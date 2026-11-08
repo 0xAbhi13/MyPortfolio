@@ -810,7 +810,7 @@ function appProjects(){
       <span class="text-[10px] px-2 py-1 bg-white/5 border border-white/10 rounded-full opacity-60 hidden sm:block">Ctrl+K to search</span>
     </div>
     <section>
-      ${folderHead('briefcase', 'VEDA Technology Internship', veda.length, 'Web Development internship tasks (excl. task-1/2/3) — live on GitHub Pages')}
+      ${folderHead('briefcase', 'VEDA Technology Internship', veda.length, 'Web Development internship tasks Day 1–30 — live on GitHub Pages')}
       <div class="grid-projects">${veda.map(projectCard).join('') || '<p class="text-xs opacity-50">No VEDA tasks yet.</p>'}</div>
     </section>
     <section>
@@ -1249,8 +1249,8 @@ function appAskAbhi(){
           <span class="hidden sm:inline-flex items-center gap-1 text-[10px] px-1.5 py-0.5 bg-violet-500/12 text-violet-300 rounded-full border border-violet-500/20">Professional</span>
           <span class="hidden lg:inline-flex items-center gap-1 text-[10px] px-1.5 py-0.5 bg-white/5 text-white/60 rounded-full border border-white/10">Offline AI</span>
         </div>
-        <p class="text-[11px] leading-none text-white/50 mt-0.5 truncate hidden sm:block">${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.projects.length : 11)} projects • ${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.certificates.length : 11)} certs • skills • verified data • private</p>
-        <p class="text-[11px] leading-none text-white/50 mt-0.5 sm:hidden">0xAbhi13 • ${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.projects.length : 11)} projects • ${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.certificates.length : 11)} certs</p>
+        <p class="text-[11px] leading-none text-white/50 mt-0.5 truncate hidden sm:block">${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.projects.length : 37)} projects • ${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.certificates.length : 11)} certs • skills • verified data • private</p>
+        <p class="text-[11px] leading-none text-white/50 mt-0.5 sm:hidden">0xAbhi13 • ${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.projects.length : 37)} projects • ${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.certificates.length : 11)} certs</p>
       </div>
       <div class="flex items-center gap-1.5 shrink-0">
         <span class="hidden md:inline-flex items-center gap-1.5 text-[10px] px-2 py-1 bg-white/[0.04] border border-white/10 rounded-full text-white/60"><i data-lucide="shield-check" class="w-3 h-3 text-violet-400"></i> No data stored</span>
@@ -1274,9 +1274,9 @@ function appAskAbhi(){
               <span class="text-[10px] opacity-40">• Just now</span>
             </div>
             <p class="font-medium"><span class="text-violet-300">Ask Abhi</span> — Portfolio Assistant for <span class="text-white font-semibold">Abhishek Jadhav (0xAbhi13)</span>.</p>
-            <p class="opacity-70 mt-1.5 text-[13px] leading-relaxed">Direct answers from this portfolio: <b>12 projects</b> with stacks and GitHub, <b>11 verified certifications</b>, 5 skill categories, education, and contact. Ask a question below.</p>
+            <p class="opacity-70 mt-1.5 text-[13px] leading-relaxed">Direct answers from this portfolio: <b>${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.projects.length : 37)} projects</b> (incl. 30 VEDA Day 1–30) with stacks and GitHub, <b>11 verified certifications</b>, 5 skill categories, education, and contact. Ask a question below.</p>
             <div class="flex flex-wrap gap-1.5 mt-3">
-              <span class="inline-flex items-center gap-1 text-[10px] px-2 py-1 bg-violet-500/12 text-violet-300 rounded-full border border-violet-500/20 font-medium"><i data-lucide="code-2" class="w-3 h-3"></i> 12 projects</span>
+              <span class="inline-flex items-center gap-1 text-[10px] px-2 py-1 bg-violet-500/12 text-violet-300 rounded-full border border-violet-500/20 font-medium"><i data-lucide="code-2" class="w-3 h-3"></i> ${(typeof ASK_ABHI_KNOWLEDGE !== 'undefined' ? ASK_ABHI_KNOWLEDGE.projects.length : 37)} projects</span>
               <span class="inline-flex items-center gap-1 text-[10px] px-2 py-1 bg-emerald-500/12 text-emerald-300 rounded-full border border-emerald-500/20 font-medium"><i data-lucide="award" class="w-3 h-3"></i> 11 certs verified</span>
               <span class="inline-flex items-center gap-1 text-[10px] px-2 py-1 bg-white/[0.04] rounded-full border border-white/10 opacity-70"><i data-lucide="lock" class="w-3 h-3"></i> Offline • Private</span>
             </div>
@@ -1289,11 +1289,11 @@ function appAskAbhi(){
       <div id="askStarters" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         ${(() => {
           const K = (typeof window !== 'undefined' && window.ASK_ABHI_KNOWLEDGE) ? window.ASK_ABHI_KNOWLEDGE : null;
-          const qs = K ? K.getSuggestedQuestions() : ["Who is Abhishek Jadhav?","What are Abhishek's skills?","Show me his 12 projects","List all 11 certifications with verify links","Which project uses Flask?","Tell me about 0xBeatForge"];
+          const qs = K ? K.getSuggestedQuestions() : ["Who is Abhishek Jadhav?","What are Abhishek's skills?","Show me his 37 projects","What VEDA internship tasks (30 tasks, Day 1–30) has he done?","Which project uses Flask?","Tell me about Countdown Timer"];
           const meta = [
             {icon:"user", desc:"Owner • BCA 2026 • Baramati", grad:"from-violet-600/20 to-indigo-600/20", border:"border-violet-500/20"},
             {icon:"cpu", desc:"5 areas • C++/Python/JS", grad:"from-amber-500/15 to-orange-500/15", border:"border-amber-500/20"},
-            {icon:"code-2", desc:"12 shipped • stacks • GitHub", grad:"from-violet-600/20 to-indigo-600/20", border:"border-violet-500/20"},
+            {icon:"code-2", desc:`${K ? K.projects.length : 37} shipped • 30 VEDA • stacks • GitHub`, grad:"from-violet-600/20 to-indigo-600/20", border:"border-violet-500/20"},
             {icon:"award", desc:"11 verified • IBM • Saylor • Jio", grad:"from-emerald-500/15 to-teal-500/15", border:"border-emerald-500/20"},
             {icon:"github", desc:"@0xAbhi13 • Source", grad:"from-zinc-700/20 to-zinc-800/20", border:"border-white/10"},
             {icon:"music", desc:"Web Audio • BeatForge", grad:"from-blue-500/15 to-cyan-500/15", border:"border-blue-500/20"},
@@ -1539,7 +1539,7 @@ function getLocalAnswer(q){
   // ── 2. Online / Offline awareness ──
   if( has('is ask abhi online') || has('is ask abhi available') || has('are you online') || has('are you available')){
     const st = K ? K.getAssistantStatus() : 'online';
-    return st === 'online' ? `Yes — <b>Ask Abhi is currently online and available</b> to answer questions. I am running locally in this portfolio (offline AI, no API) and ready to help.<br><span class="text-[11px] opacity-60">Status: online • Version ${K ? K.version : '2.1.0'} • Last update ${K ? K.lastUpdate : '2026-08-31'}</span>` : `Ask Abhi is currently <b>offline</b> because the AI service is unavailable. Please try again shortly.`;
+    return st === 'online' ? `Yes — <b>Ask Abhi is currently online and available</b> to answer questions. I am running locally in this portfolio (offline AI, no API) and ready to help.<br><span class="text-[11px] opacity-60">Status: online • Version ${K ? K.version : '2.2.0'} • Last update ${K ? K.lastUpdate : '2026-11-08'}</span>` : `Ask Abhi is currently <b>offline</b> because the AI service is unavailable. Please try again shortly.`;
   }
   if( has('is abhishek online') || has('is abhishek available') || has('is abhishek here') || has('is abhi online') && !has('ask abhi')){
     return K ? K.getOwnerPresence() : `I can't confirm Abhishek's personal real-time availability unless a live presence system is connected. Ask Abhi being online does not mean Abhishek is online. For urgent contact, use email <a href="mailto:${_contact.email}" class="text-violet-300 underline">${_contact.email}</a> or LinkedIn.`;
@@ -1572,6 +1572,20 @@ function getLocalAnswer(q){
   const phpProjects = _projects.filter(p=> p.stack.join(' ').toLowerCase().includes('php'));
   const sqliteProjects = _projects.filter(p=> p.stack.join(' ').toLowerCase().includes('sqlite'));
   const mysqlProjects = _projects.filter(p=> p.stack.join(' ').toLowerCase().includes('mysql'));
+  const vedaProjects = _projects.filter(p=> p.folder==='veda');
+  const vedaDay = (()=>{ const m = clean.match(/day[\s-]*(\d+)/) || clean.match(/task[\s-]*(\d+)/); return m ? m[1] : null; })();
+  if( vedaDay && (has('day') || has('task') || has('veda') || has('internship')) ){
+    const hit = vedaProjects.filter(p=> (p.purpose||'').toLowerCase().includes(`task ${vedaDay}`) || (p.purpose||'').toLowerCase().includes(`day ${vedaDay} of 45`) || (p.purpose||'').toLowerCase().includes(`day ${vedaDay} —`));
+    if(hit.length){
+      askAbhiContext.lastProject = hit[0];
+      return `<b>VEDA Technology — Day/Task ${vedaDay} — ${vedaProjects.length} tasks total (Day 1–30)</b><br><br>${hit.map(p=> fmtProj(p)).join('')}<br>Facts: ${hit[0].facts.join(' • ')}<br>GitHub: <a href="${hit[0].github}" target="_blank" class="text-violet-300 underline">${hit[0].github}</a>${hit[0].demo?` • Live: <a href="${hit[0].demo}" target="_blank" class="text-violet-300 underline">${hit[0].demo}</a>`:''}<br>[OPEN_PROJECTS]`;
+    }
+  }
+  if( has('veda') || has('internship') ){
+    const list = vedaProjects.map(p=> `• <b>${p.name}</b> — ${p.category}<br><span class="text-[11px] opacity-60">${p.purpose}</span><br><span class="text-[11px]"><a href="${p.github}" target="_blank" class="text-violet-300 underline">GitHub →</a>${p.demo?` • <a href="${p.demo}" target="_blank" class="text-violet-300 underline">Live →</a>`:''}</span>`).join('<br><br>');
+    if(vedaProjects[0]) askAbhiContext.lastProject = vedaProjects[0];
+    return `<b>VEDA Technology Internship — ${vedaProjects.length} tasks (Day 1–30) — Web Development</b><br><br>${list}<br><br>All are vanilla HTML/CSS/JS, no frameworks, live on GitHub Pages. Ask “Tell me about Countdown Timer” or “Day 14” for any task.<br>[OPEN_PROJECTS]`;
+  }
   if( has('which project uses flask') || has('what projects use flask') || (has('flask') && !has('project') && askAbhiContext.lastProject) || (has('which one uses flask')) ){
     if(flaskProjects.length){
       askAbhiContext.lastProject = flaskProjects[0];
@@ -1685,14 +1699,14 @@ function getLocalAnswer(q){
   if(has('system status') || has('assistant status') || has('website status') || has('backend status')){
     const aSt = K ? K.getAssistantStatus() : 'online';
     const wSt = K ? K.getWebsiteStatus() : _website.hosting;
-    return `<b>System Status</b><br>• Assistant (Ask Abhi): <b>${aSt}</b> (v${K?K.version:'2.1.0'})<br>• Website: ${_website.url} — hosted on <b>${wSt}</b><br>• Last knowledge update: ${K?K.lastUpdate:'2026-08-31'}<br>• Backend: offline (no API, local knowledge at <code>js/askAbhiKnowledge.js</code>)<br><span class="opacity-60 text-xs">No secrets exposed — no API keys, no env vars.</span>`;
+    return `<b>System Status</b><br>• Assistant (Ask Abhi): <b>${aSt}</b> (v${K?K.version:'2.2.0'})<br>• Website: ${_website.url} — hosted on <b>${wSt}</b><br>• Last knowledge update: ${K?K.lastUpdate:'2026-11-08'}<br>• Backend: offline (no API, local knowledge at <code>js/askAbhiKnowledge.js</code>)<br><span class="opacity-60 text-xs">No secrets exposed — no API keys, no env vars.</span>`;
   }
 
   // ── 11. Search fallback — dynamic ──
   const hits = (typeof searchIndex !== 'undefined' ? searchIndex : []).filter(it=> tokens.some(w=> w.length>2 && it.keywords.includes(w))).slice(0,4);
   if(hits.length) return `<b>Found related to “${raw.replace(/</g,'&lt;')}”:</b><br>${hits.map(h=>`• <b>${h.title}</b> <span class="opacity-60">(${h.category})</span>`).join('<br>')}<br><br>Try: <i>List all 11 certifications</i> • <i>Verify Jio AI</i> • <i>What is CS301?</i>`;
   // ── 12. Unknown — no hallucination ──
-  return `I don't have that information in my portfolio knowledge base yet.<br><br>I can help with: <b>who is Abhishek</b>, <b>11 certifications</b> with verify, <b>${_projects.length} projects</b> (try “which uses Flask?”), <b>skills</b>, <b>education</b>, <b>contact</b>, <b>hosting</b> (${_website.hosting}), and <b>navigation</b> (say “take me to projects”).<br><span class="opacity-60 text-xs">Knowledge: <code>js/askAbhiKnowledge.js</code> v${K?K.version:'2.1.0'} • ${K?K.lastUpdate:'2026-08-31'} • Never invent — only portfolio data.</span>`;
+  return `I don't have that information in my portfolio knowledge base yet.<br><br>I can help with: <b>who is Abhishek</b>, <b>11 certifications</b> with verify, <b>${_projects.length} projects</b> incl. <b>30 VEDA tasks Day 1–30</b> (try “veda internship” or “which uses Flask?”), <b>skills</b>, <b>education</b>, <b>contact</b>, <b>hosting</b> (${_website.hosting}), and <b>navigation</b> (say “take me to projects”).<br><span class="opacity-60 text-xs">Knowledge: <code>js/askAbhiKnowledge.js</code> v${K?K.version:'2.2.0'} • ${K?K.lastUpdate:'2026-11-08'} • Never invent — only portfolio data.</span>`;
 }
 function renderAskContent(txt){
   const map={"[OPEN_PROJECTS]":["projects","Open Projects"],"[OPEN_SKILLS]":["skills","Open Skills"],"[OPEN_CERTIFICATIONS]":["certifications","Open Certifications"],"[OPEN_PHOTOS]":["events","Open Events"],"[OPEN_EVENTS]":["events","Open Events"],"[OPEN_RESUME]":["resume","Open Resume"],"[OPEN_ABOUT]":["about","Open About"],"[OPEN_CONTACT]":["contact","Open Contact"]};

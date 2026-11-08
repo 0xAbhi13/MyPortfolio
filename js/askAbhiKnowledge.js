@@ -4,8 +4,8 @@
 // Architecture: identity / about / education / skills / projects / certificates / links / contact / website / assistant
 // All data is derived from live portfolio globals where possible — no duplication.
 (function(global){
-  const VERSION = "2.1.0";
-  const LAST_UPDATE = "2026-08-31";
+  const VERSION = "2.2.0";
+  const LAST_UPDATE = "2026-11-08";
 
   // safe live getter — reads current value each time (dynamic website awareness)
   // Handles const/let top-level globals (not on window) — critical for 0 projects/certificates bug
@@ -78,6 +78,19 @@
     // ── Projects — dynamic, with full intelligence ──
     get projects(){ return live('projects', []); },
 
+    // ── VEDA Technology Internship — dynamic from live projects ──
+    get internship(){
+      const veda = live('projects', []).filter(p=>p.folder==='veda');
+      return {
+        org: "VEDA Technology",
+        program: "Web Development Internship (45-day)",
+        range: "Day 1–30",
+        count: veda.length,
+        projects: veda
+      };
+    },
+    get vedaProjects(){ return this.internship.projects; },
+
     // ── Certificates — dynamic (supports both certifications & certs globals) ──
     get certificates(){
       const a = live('certifications', null);
@@ -125,7 +138,7 @@
       hostingNote: "Deployed on GitHub Pages (no build, static vanilla HTML/CSS/JS). Source: https://github.com/0xAbhi13/MyPortfolio",
       sourceCode: "https://github.com/0xAbhi13/MyPortfolio",
       builtWith: ["HTML5","CSS3","JavaScript (Vanilla)","Tailwind CDN","GSAP 3.12.5","Lottie","Lucide","Web Audio API","HTML5 Canvas","JetBrains Mono / Syne / Inter"],
-      features: ["Desktop OS shell with Windows-style controls on right (_ □ ×)","Single-window manager (drag/resize 8-dir, zIndex, windowIn 0.38s)","Phone 390×780 frame with pop sheet 0.48s for every section","Spotlight search Ctrl+K","Ask Abhi offline AI (no API)","Wallpaper Unsplash + mesh + particles (desktop 56, phone 28)","Wavecont 2:24 audio (file:// + http://)","Briefcase favicon gradient","Universal responsive 320→1536"],
+      features: ["Desktop OS shell with Windows-style controls on right (_ □ ×)","Single-window manager (drag/resize 8-dir, zIndex, windowIn 0.38s)","Phone 390×780 frame with pop sheet 0.48s for every section","Spotlight search Ctrl+K","Ask Abhi offline AI v2.2.0 (no API) — 37 projects incl. 30 VEDA Day 1–30","Wallpaper Unsplash + mesh + particles (desktop 56, phone 28)","Wavecont 2:24 audio (file:// + http://)","Briefcase favicon gradient","Universal responsive 320→1536"],
       sections: ["Finder","About","Projects","Skills","Certifications (11)","Events","Resume (Coming Soon)","Contact","Terminal","Ask Abhi","Music Player","Spotlight"],
       design: "Dark theme #050510 / #0a0a1a, violet #8b5cf6→#4f46e5, Windows controls on right, macOS-inspired desktop, cinematic motion",
       animations: ["Boot shimmer 1.2s (3s)","wallpaperPan 30s (desktop)","iconPulseGlow 2.8s + gradientShift 8s","windowIn 0.38s spring","phone pop 0.48s spring 0.34,1.56","msgIn 0.24s","particleCanvas"],
@@ -144,6 +157,7 @@
       capabilities: [
         "Answer who is Abhishek / who owns portfolio / who is Ask Abhi",
         "List and explain all projects with stacks, GitHub, features (natural language)",
+        "Explain VEDA Technology internship — 30 tasks, Day 1–30 (Tasks 1–10, 12 + 11, 13–30) with GitHub + live demos",
         "List all 11 certificates — all verified — with issuer, ID, verify link",
         "Detail skills by category and currently levelling up",
         "Provide contact & social links (never fake)",
@@ -165,6 +179,13 @@
     const all = this.projects;
     if(!q.trim()) return all;
     // special intents
+    if(q.includes('veda') || q.includes('internship')) return all.filter(p=> p.folder==='veda');
+    const dayMatch = q.match(/day[\s-]*(\d+)/) || q.match(/task[\s-]*(\d+)/);
+    if(dayMatch){
+      const n = dayMatch[1];
+      const hit = all.filter(p=> (p.purpose||'').toLowerCase().includes(`task ${n}`) || (p.purpose||'').toLowerCase().includes(`day ${n} of 45`) || (p.purpose||'').toLowerCase().includes(`day ${n} —`) || p.id.includes(`task-${n}`));
+      if(hit.length) return hit;
+    }
     if(q.includes('flask')) return all.filter(p=> p.stack.join(' ').toLowerCase().includes('flask'));
     if(q.includes('javascript') || q.includes(' js')) return all.filter(p=> p.stack.join(' ').toLowerCase().includes('javascript'));
     if(q.includes('python')) return all.filter(p=> p.stack.join(' ').toLowerCase().includes('python'));
@@ -239,14 +260,15 @@
 
   // Suggested questions — generated from actual knowledge (dynamic) — education+contact removed per request, English only
   knowledge.getSuggestedQuestions = function(){
-    const projs = this.projects.slice(0,2).map(p=> `Tell me about ${p.name}`);
+    const veda = this.projects.filter(p=>p.folder==='veda');
+    const vedaTail = veda.length ? [`Tell me about ${veda[veda.length-1].name}`] : this.projects.slice(0,1).map(p=> `Tell me about ${p.name}`);
     return [
       "Who is Abhishek Jadhav?",
       "What are Abhishek's skills?",
       `Show me his ${this.projects.length} projects`,
-      "List all 11 certifications with verify links",
+      `What VEDA internship tasks (${veda.length} tasks, Day 1–30) has he done?`,
       "Which project uses Flask?",
-      ...projs
+      ...vedaTail
     ].slice(0,6);
   };
 
