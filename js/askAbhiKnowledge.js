@@ -40,7 +40,7 @@
       assistantCreator: "Abhishek Jadhav",
       portfolioRepository: "MyPortfolio",
       githubPortfolio: "https://github.com/0xAbhi13/MyPortfolio",
-      portfolioWebsite: "https://0xabhi13.github.io/MyPortfolio/",
+      portfolioWebsite: "https://0xabhi13.bond/",
       description: "Official AI assistant for Abhishek Jadhav's portfolio — helps visitors learn about Abhishek, his skills, projects, certificates, and website"
     },
 
@@ -57,7 +57,7 @@
         avatar: p.avatar || "assets/profile/profilepic.jpg",
         github: p.github || "https://github.com/0xAbhi13",
         linkedin: p.linkedin || "https://linkedin.com/in/0xAbhi13",
-        email: p.email || "contact.0xabhi13@gmail.com"
+        email: p.email || "contact@0xabhi13.bond"
       };
     },
     get about(){ const p = live('profile', {}); return p.summary || ""; },
@@ -108,18 +108,18 @@
         githubProfile: p.github || "https://github.com/0xAbhi13",
         githubUsername: "0xAbhi13",
         linkedin: p.linkedin || "https://linkedin.com/in/0xAbhi13",
-        email: p.email || "contact.0xabhi13@gmail.com",
+        email: p.email || "contact@0xabhi13.bond",
         portfolioRepo: "MyPortfolio",
         githubPortfolio: "https://github.com/0xAbhi13/MyPortfolio",
-        portfolioWebsite: "https://0xabhi13.github.io/MyPortfolio/",
-        portfolioUrl: "https://0xabhi13.github.io/MyPortfolio/",
+        portfolioWebsite: "https://0xabhi13.bond/",
+        portfolioUrl: "https://0xabhi13.bond/",
         sourceCode: "https://github.com/0xAbhi13/MyPortfolio"
       };
     },
     get contact(){
       const p = live('profile', {});
       return {
-        email: p.email || "contact.0xabhi13@gmail.com",
+        email: p.email || "contact@0xabhi13.bond",
         github: p.github || "https://github.com/0xAbhi13",
         linkedin: p.linkedin || "https://linkedin.com/in/0xAbhi13",
         location: p.location || "Baramati, Maharashtra, India",
@@ -130,7 +130,7 @@
     // ── Website metadata — only known, no invention ──
     website: {
       title: "Abhishek Jadhav — 0xAbhi13 | Creative Developer Portfolio",
-      url: "https://0xabhi13.github.io/MyPortfolio/",
+      url: "https://0xabhi13.bond/",
       repo: "https://github.com/0xAbhi13/MyPortfolio",
       portfolioRepo: "MyPortfolio",
       githubPortfolio: "https://github.com/0xAbhi13/MyPortfolio",

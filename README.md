@@ -2,12 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=0xAbhi13&fontSize=72&fontColor=ffffff&fontAlignY=35&desc=ABHISHEK%20JADHAV%20%E2%80%94%20Creative%20Developer&descAlignY=52&descSize=14&animation=fadeIn" width="100%"/>
 
-<a href="https://0xabhi13.github.io/MyPortfolio/">
+<a href="https://0xabhi13.bond/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2100&pause=900&color=8B5CF6&center=true&vCenter=true&width=880&height=44&lines=Desktop+OS+Portfolio+%E2%9C%A8+Not+a+page+%E2%80%94+an+OS;7+Projects+%E2%80%A2+9+Certs+Verified+%E2%80%A2+Ask+Abhi+AI;Ctrl%2BK+to+Search+%E2%80%A2+Double-click+to+Open+%E2%80%A2+Drag+%26+Resize" alt="typing" />
 </a>
 
 <p>
-  <a href="https://0xabhi13.github.io/MyPortfolio/"><img src="https://img.shields.io/badge/Live_Demo-Open_OS-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a1a" height="32"/></a>
+  <a href="https://0xabhi13.bond/"><img src="https://img.shields.io/badge/Live_Demo-Open_OS-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a1a" height="32"/></a>
   <a href="https://github.com/0xAbhi13/MyPortfolio"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="32"/></a>
   <a href="https://github.com/0xAbhi13/0xBeatForge"><img src="https://img.shields.io/badge/BeatForge-Audio-06B6D4?style=for-the-badge&logo=javascript&logoColor=white&labelColor=0a0a1a" height="32"/></a>
   <a href="https://github.com/0xAbhi13/0xPDFForge"><img src="https://img.shields.io/badge/PDFForge-PDF-4f46e5?style=for-the-badge&logo=python&logoColor=white&labelColor=0a0a1a" height="32"/></a>
@@ -25,7 +25,7 @@
 
 <img src="og-banner.png" width="100%" style="border-radius:16px; border:1px solid rgba(255,255,255,0.08)" alt="preview"/>
 
-<sub>Baramati → World · BCA 2026 · C++ · Python · JavaScript · Single Window · 390×780 Phone · Wavecont 2:24</sub>
+<sub>Baramati · BCA 2026 · C++ · Python · JavaScript · Single Window · 390×780 Phone · Wavecont 2:24</sub>
 
 </div>
 
@@ -35,7 +35,7 @@
 
 ### ⚡ How to *feel* it — 5 sec
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=1700&pause=500&color=34d399&width=740&height=22&lines=%24+open+https%3A%2F%2F0xabhi13.github.io%2FMyPortfolio%2F+%E2%80%94+Boot+3s+%E2%86%92+ABHISHEK" alt="flow" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=1700&pause=500&color=34d399&width=740&height=22&lines=%24+open+https%3A%2F%2F0xabhi13.bond%2F+%E2%80%94+Boot+3s+%E2%86%92+ABHISHEK" alt="flow" />
 
 | | | |
 |:---:|:---:|:---:|
@@ -142,6 +142,7 @@ python -m http.server 8000  # → http://localhost:8000
 ```text
 MyPortfolio/
 ├─ index.html          # OS shell — wallpaper + Lottie boot + 390×780 phone + search fix
+├─ contact/index.html  # standalone contact form (separate folder → https://contact.0xabhi13.bond; linked from Contact app + back-link to https://0xabhi13.bond)
 ├─ css/style.css       # windowIn 0.38s · pop 0.48s · iconPulse + searchRing 2.8s
 ├─ js/data.js          # 7 projects · 11 certs · playlist
 ├─ js/askAbhiKnowledge.js  # centralized v2.1
@@ -161,7 +162,7 @@ MyPortfolio/
 
 [![GitHub](https://img.shields.io/badge/GitHub-@0xAbhi13-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xAbhi13)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0xAbhi13-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/0xAbhi13)
-[![Email](https://img.shields.io/badge/Email-contact.0xabhi13@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.0xabhi13@gmail.com)
+[![Email](https://img.shields.io/badge/Email-contact@0xabhi13.bond-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@0xabhi13.bond)
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xAbhi13&theme=tokyonight" height="150"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0xAbhi13&theme=tokyonight" height="150"/>

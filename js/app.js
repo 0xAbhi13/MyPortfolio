@@ -1168,6 +1168,10 @@ function appContact(){
   <div class="p-6 flex flex-col items-center gap-4 max-w-md mx-auto w-full">
     <h2 class="text-xl font-bold flex items-center gap-2"><i data-lucide="message-circle" class="w-5 h-5 text-violet-400"></i> Get in touch</h2>
     <p class="text-sm opacity-60 text-center">Open to internships, junior roles & collaboration — replies within 24h.</p>
+    <a href="https://contact.0xabhi13.bond" class="w-full py-3 px-4 bg-gradient-to-r from-violet-600 to-indigo-600 hover:opacity-90 active:scale-[0.99] text-white rounded-2xl text-sm font-bold flex items-center justify-center gap-2 transition shadow-lg shadow-violet-600/25">
+      <i data-lucide="send" class="w-4 h-4 shrink-0"></i> Open full contact form
+      <i data-lucide="arrow-right" class="w-4 h-4 shrink-0"></i>
+    </a>
     <div class="w-full space-y-3">
       <a href="mailto:${p.email}" class="group flex items-center gap-3 p-3.5 bg-white/[0.06] border border-white/10 rounded-2xl hover:bg-white/[0.09] hover:border-violet-500/20 transition-all">
         <span class="w-11 h-11 rounded-xl bg-gradient-to-br from-blue-500/20 to-cyan-500/20 border border-blue-500/20 flex items-center justify-center shrink-0 shadow-inner group-hover:scale-105 transition-transform"><i data-lucide="mail" class="w-5 h-5 text-blue-300 shrink-0"></i></span>
@@ -1407,13 +1411,13 @@ let askAbhiContext = { lastProject: null, lastCert: null, lastQuery: "", history
 function getLocalAnswer(q){
   const K = (typeof window !== 'undefined' && window.ASK_ABHI_KNOWLEDGE) ? window.ASK_ABHI_KNOWLEDGE : null;
   // fallbacks to raw globals if knowledge not loaded
-  const _profile = K ? K.owner : (typeof profile !== 'undefined' ? profile : {name:"Abhishek Jadhav", alias:"0xAbhi13", headline:"Creative Developer | C++ • Python • JavaScript | BCA Student — Baramati, Maharashtra", summary:"BCA student from Baramati learning the craft from the ground up — C++ for fundamentals, Python for shipping, JavaScript for the web.", location:"Baramati, Maharashtra, India", email:"contact.0xabhi13@gmail.com", github:"https://github.com/0xAbhi13", linkedin:"https://linkedin.com/in/0xAbhi13", education:{degree:"Bachelor of Computer Applications (BCA)", institution:"BCA Program — Baramati, Maharashtra", graduation:"2026", cgpa:"Currently Pursuing", affiliation:"Computer Science Fundamentals"}});
+  const _profile = K ? K.owner : (typeof profile !== 'undefined' ? profile : {name:"Abhishek Jadhav", alias:"0xAbhi13", headline:"Creative Developer | C++ • Python • JavaScript | BCA Student — Baramati, Maharashtra", summary:"BCA student from Baramati learning the craft from the ground up — C++ for fundamentals, Python for shipping, JavaScript for the web.", location:"Baramati, Maharashtra, India", email:"contact@0xabhi13.bond", github:"https://github.com/0xAbhi13", linkedin:"https://linkedin.com/in/0xAbhi13", education:{degree:"Bachelor of Computer Applications (BCA)", institution:"BCA Program — Baramati, Maharashtra", graduation:"2026", cgpa:"Currently Pursuing", affiliation:"Computer Science Fundamentals"}});
   const _education = K ? K.education : (_profile.education || {degree:"Bachelor of Computer Applications (BCA)", institution:"BCA Program — Baramati, Maharashtra", graduation:"2026", cgpa:"Currently Pursuing", affiliation:"Computer Science Fundamentals"});
   const _projects = K ? K.projects : (typeof projects !== 'undefined' ? projects : []);
   const _certs = K ? K.certificates : (typeof certifications !== 'undefined' ? certifications : []);
   const _skills = K ? K.skills : (typeof skills !== 'undefined' ? skills : []);
-  const _links = K ? K.links : { github:"https://github.com/0xAbhi13", linkedin:"https://linkedin.com/in/0xAbhi13", portfolioWebsite:"https://0xabhi13.github.io/MyPortfolio/", githubPortfolio:"https://github.com/0xAbhi13/MyPortfolio", portfolioUrl:"https://0xabhi13.github.io/MyPortfolio/", email:_profile.email };
-  const _website = K ? K.website : { hosting:"GitHub Pages", url:"https://0xabhi13.github.io/MyPortfolio/", repo:"https://github.com/0xAbhi13/MyPortfolio", builtWith:["HTML5","CSS3","JavaScript"] };
+  const _links = K ? K.links : { github:"https://github.com/0xAbhi13", linkedin:"https://linkedin.com/in/0xAbhi13", portfolioWebsite:"https://0xabhi13.bond/", githubPortfolio:"https://github.com/0xAbhi13/MyPortfolio", portfolioUrl:"https://0xabhi13.bond/", email:_profile.email };
+  const _website = K ? K.website : { hosting:"GitHub Pages", url:"https://0xabhi13.bond/", repo:"https://github.com/0xAbhi13/MyPortfolio", builtWith:["HTML5","CSS3","JavaScript"] };
   const _identity = K ? K.identity : { assistantName:"Ask Abhi", ownerName:"Abhishek Jadhav", githubUsername:"0xAbhi13", creator:"Abhishek Jadhav" };
   const _contact = K ? K.contact : { email:_profile.email, github:_profile.github, linkedin:_profile.linkedin, location:_profile.location };
 

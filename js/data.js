@@ -14,7 +14,7 @@ const profile = {
     cgpa: "Currently Pursuing",
     graduation: "2026"
   },
-  email: "contact.0xabhi13@gmail.com",
+  email: "contact@0xabhi13.bond",
   linkedin: "https://linkedin.com/in/0xAbhi13",
   github: "https://github.com/0xAbhi13",
   location: "Baramati, Maharashtra, India",
@@ -32,7 +32,7 @@ const projects = [
     folder: "web",
     purpose: "This portfolio itself — a macOS-inspired desktop OS built as a fully interactive operating system. Vanilla HTML/CSS/JS only — no frameworks, no build — featuring draggable single-window manager, Spotlight (Ctrl+K), Ask Abhi offline AI, Wavecont 2:24 music bar (file:// + http://), and universal responsive phone 390×780. Every pixel is cinematic motion with zero dependencies.",
     github: "https://github.com/0xAbhi13/MyPortfolio",
-    demo: "https://0xabhi13.github.io/MyPortfolio/",
+    demo: "https://0xabhi13.bond/",
     stack: ["HTML5","CSS3","JavaScript","Tailwind CDN","GSAP 3.12.5","Lottie","Lucide","Web Audio API"],
     facts: ["Desktop OS: ABHISHEK centered + 0xAbhi13 menu + Unsplash wallpaper + particleCanvas 56 + GSAP parallax","Single-window manager: drag/resize/zIndex/traffic (close/min/max) + windowIn 0.38s spring — 1 at a time","Ask Abhi v2.2.0: avatar Online, 6 starters, local searchIndex 78 (37 projects incl. 30 VEDA Day 1–30), offline — no API","MusicBar: Wavecont 2:24 assets/audio/wavecont.mp3 5.7MB — preload metadata, crossOrigin='', file:// + http:// both, View→GitHub","Professional icons: 14× 96×96 SVG linearGradient #8b5cf6→#4f46e5 — iconPulseGlow 2.8s + gradientShift 8s","37 projects (BeatForge/PDFForge/MyPortfolio + 4 AI/CV Python + 30 VEDA internship) • Spotlight Ctrl+K • Terminal • Events gallery • Resume Coming Soon 85%","Fully vanilla — CDN Tailwind + lucide + lottie-player + gsap — deployed on GitHub Pages (no build)"],
     screenshots: [{label:"Hero — Desktop OS", src:"assets/projects/developer-portfolio/hero.png"}, {label:"Overview — Window Manager", src:"assets/projects/developer-portfolio/overview.png"}]
