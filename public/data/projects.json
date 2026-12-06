@@ -1,0 +1,2035 @@
+{
+  "success": true,
+  "data": [
+    {
+      "_id": "developer-portfolio",
+      "title": "Developer Portfolio — Abhishek OS",
+      "shortDescription": "This portfolio itself — a macOS-inspired desktop OS built as a fully interactive operating system. Vanilla HTML/CSS/JS only — no frameworks, no build — featuring draggable single-window manager, Spotlight (Ctrl+K), Ask Abhi offline AI, Wavecont 2:24 music bar (file:// + http://), and universal responsive phone 390×780. Every pixel is cinematic motion with zero dependencies.",
+      "description": "This portfolio itself — a macOS-inspired desktop OS built as a fully interactive operating system. Vanilla HTML/CSS/JS only — no frameworks, no build — featuring draggable single-window manager, Spotlight (Ctrl+K), Ask Abhi offline AI, Wavecont 2:24 music bar (file:// + http://), and universal responsive phone 390×780. Every pixel is cinematic motion with zero dependencies.",
+      "thumbnail": {
+        "url": "/user-assets/projects/developer-portfolio/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/developer-portfolio/hero.png",
+          "label": "Hero — Desktop OS"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/developer-portfolio/overview.png",
+          "label": "Overview — Window Manager"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Tailwind CDN",
+        "GSAP 3.12.5",
+        "Lottie",
+        "Lucide",
+        "Web Audio API"
+      ],
+      "features": [
+        "Desktop OS: ABHISHEK centered + 0xAbhi13 menu + Unsplash wallpaper + particleCanvas 56 + GSAP parallax",
+        "Single-window manager: drag/resize/zIndex/traffic (close/min/max) + windowIn 0.38s spring — 1 at a time",
+        "Ask Abhi v2.2.0: avatar Online, 6 starters, local searchIndex 78 (37 projects incl. 30 VEDA Day 1–30), offline — no API",
+        "MusicBar: Wavecont 2:24 assets/audio/wavecont.mp3 5.7MB — preload metadata, crossOrigin='', file:// + http:// both, View→GitHub",
+        "Professional icons: 14× 96×96 SVG linearGradient #8b5cf6→#4f46e5 — iconPulseGlow 2.8s + gradientShift 8s",
+        "37 projects (BeatForge/PDFForge/MyPortfolio + 4 AI/CV Python + 30 VEDA internship) • Spotlight Ctrl+K • Terminal • Events gallery • Resume Coming Soon 85%",
+        "Fully vanilla — CDN Tailwind + lucide + lottie-player + gsap — deployed on GitHub Pages (no build)"
+      ],
+      "category": "Web • OS • Editorial",
+      "githubUrl": "https://github.com/0xAbhi13/MyPortfolio",
+      "liveUrl": "https://0xabhi13.bond/",
+      "status": "Live",
+      "folder": "web",
+      "name": "Developer Portfolio — Abhishek OS",
+      "purpose": "This portfolio itself — a macOS-inspired desktop OS built as a fully interactive operating system. Vanilla HTML/CSS/JS only — no frameworks, no build — featuring draggable single-window manager, Spotlight (Ctrl+K), Ask Abhi offline AI, Wavecont 2:24 music bar (file:// + http://), and universal responsive phone 390×780. Every pixel is cinematic motion with zero dependencies.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Tailwind CDN",
+        "GSAP 3.12.5",
+        "Lottie",
+        "Lucide",
+        "Web Audio API"
+      ],
+      "facts": [
+        "Desktop OS: ABHISHEK centered + 0xAbhi13 menu + Unsplash wallpaper + particleCanvas 56 + GSAP parallax",
+        "Single-window manager: drag/resize/zIndex/traffic (close/min/max) + windowIn 0.38s spring — 1 at a time",
+        "Ask Abhi v2.2.0: avatar Online, 6 starters, local searchIndex 78 (37 projects incl. 30 VEDA Day 1–30), offline — no API",
+        "MusicBar: Wavecont 2:24 assets/audio/wavecont.mp3 5.7MB — preload metadata, crossOrigin='', file:// + http:// both, View→GitHub",
+        "Professional icons: 14× 96×96 SVG linearGradient #8b5cf6→#4f46e5 — iconPulseGlow 2.8s + gradientShift 8s",
+        "37 projects (BeatForge/PDFForge/MyPortfolio + 4 AI/CV Python + 30 VEDA internship) • Spotlight Ctrl+K • Terminal • Events gallery • Resume Coming Soon 85%",
+        "Fully vanilla — CDN Tailwind + lucide + lottie-player + gsap — deployed on GitHub Pages (no build)"
+      ]
+    },
+    {
+      "_id": "0xbeatforge",
+      "title": "0xBeatForge",
+      "shortDescription": "A cinematic browser-based beat sequencer where music is built layer by layer using the Web Audio API. Craft patterns, stack layers, and shape rhythms in a tactile, studio-inspired interface.",
+      "description": "A cinematic browser-based beat sequencer where music is built layer by layer using the Web Audio API. Craft patterns, stack layers, and shape rhythms in a tactile, studio-inspired interface.",
+      "thumbnail": {
+        "url": "/user-assets/projects/0xbeatforge/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/0xbeatforge/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/0xbeatforge/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "JavaScript",
+        "Web Audio API",
+        "HTML5",
+        "CSS3",
+        "Python"
+      ],
+      "features": [
+        "Layer-by-layer beat construction",
+        "Web Audio API timing & scheduling",
+        "Cinematic studio-inspired UI",
+        "Browser-based — no install",
+        "Sequencer grid with real-time playback"
+      ],
+      "category": "Web Audio • Music",
+      "githubUrl": "https://github.com/0xAbhi13/0xBeatForge",
+      "liveUrl": "",
+      "status": "Live",
+      "folder": "web",
+      "name": "0xBeatForge",
+      "purpose": "A cinematic browser-based beat sequencer where music is built layer by layer using the Web Audio API. Craft patterns, stack layers, and shape rhythms in a tactile, studio-inspired interface.",
+      "stack": [
+        "JavaScript",
+        "Web Audio API",
+        "HTML5",
+        "CSS3",
+        "Python"
+      ],
+      "facts": [
+        "Layer-by-layer beat construction",
+        "Web Audio API timing & scheduling",
+        "Cinematic studio-inspired UI",
+        "Browser-based — no install",
+        "Sequencer grid with real-time playback"
+      ]
+    },
+    {
+      "_id": "0xpdfforge",
+      "title": "0xPDFForge",
+      "shortDescription": "A creative PDF generation platform that transforms web projects and content into beautifully designed PDF documents using customizable templates and automated analysis. Ideal for portfolios, reports, and docs.",
+      "description": "A creative PDF generation platform that transforms web projects and content into beautifully designed PDF documents using customizable templates and automated analysis. Ideal for portfolios, reports, and docs.",
+      "thumbnail": {
+        "url": "/user-assets/projects/0xpdfforge/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/0xpdfforge/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/0xpdfforge/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "JavaScript",
+        "HTML",
+        "Docker",
+        "Shell"
+      ],
+      "features": [
+        "Web → PDF with custom templates",
+        "Automated content analysis",
+        "Beautiful typography & layout",
+        "Batch generation support",
+        "Docker ready"
+      ],
+      "category": "PDF • Automation",
+      "githubUrl": "https://github.com/0xAbhi13/0xPDFForge",
+      "liveUrl": "",
+      "status": "Live",
+      "folder": "web",
+      "name": "0xPDFForge",
+      "purpose": "A creative PDF generation platform that transforms web projects and content into beautifully designed PDF documents using customizable templates and automated analysis. Ideal for portfolios, reports, and docs.",
+      "stack": [
+        "Python",
+        "JavaScript",
+        "HTML",
+        "Docker",
+        "Shell"
+      ],
+      "facts": [
+        "Web → PDF with custom templates",
+        "Automated content analysis",
+        "Beautiful typography & layout",
+        "Batch generation support",
+        "Docker ready"
+      ]
+    },
+    {
+      "_id": "0xemotion",
+      "title": "0xEmotion",
+      "shortDescription": "AI facial expression recognition that runs entirely offline. Flask + OpenCV detect faces from webcam or upload and classify the visible expression.",
+      "description": "AI facial expression recognition that runs entirely offline. Flask + OpenCV detect faces from webcam or upload and classify the visible expression.",
+      "thumbnail": {
+        "url": "/user-assets/projects/0xemotion/interface.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/0xemotion/interface.png",
+          "label": "Interface"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/0xemotion/demo.png",
+          "label": "Demo"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "Flask",
+        "OpenCV",
+        "NumPy"
+      ],
+      "features": [
+        "Face detection from webcam or upload",
+        "Expression classification — offline, no cloud",
+        "Flask backend",
+        "Transparent fallback when no model"
+      ],
+      "category": "AI • Vision",
+      "githubUrl": "https://github.com/0xAbhi13/0xEmotion",
+      "liveUrl": "",
+      "status": "Live",
+      "folder": "python",
+      "name": "0xEmotion",
+      "purpose": "AI facial expression recognition that runs entirely offline. Flask + OpenCV detect faces from webcam or upload and classify the visible expression.",
+      "stack": [
+        "Python",
+        "Flask",
+        "OpenCV",
+        "NumPy"
+      ],
+      "facts": [
+        "Face detection from webcam or upload",
+        "Expression classification — offline, no cloud",
+        "Flask backend",
+        "Transparent fallback when no model"
+      ]
+    },
+    {
+      "_id": "0xmagicsearch",
+      "title": "0xMagicSearch",
+      "shortDescription": "Local AI object detection that turns your webcam into a scanner. Lightweight YOLOv4-tiny via OpenCV identifies objects in real time.",
+      "description": "Local AI object detection that turns your webcam into a scanner. Lightweight YOLOv4-tiny via OpenCV identifies objects in real time.",
+      "thumbnail": {
+        "url": "/user-assets/projects/0xmagicsearch/scanner.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/0xmagicsearch/scanner.png",
+          "label": "Scanner"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/0xmagicsearch/detection.png",
+          "label": "Detection"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "Flask",
+        "OpenCV",
+        "YOLOv4-tiny"
+      ],
+      "features": [
+        "Real-time object detection via webcam",
+        "YOLOv4-tiny with OpenCV DNN",
+        "Local knowledge base enriches detection",
+        "No cloud API"
+      ],
+      "category": "Vision • Real-time",
+      "githubUrl": "https://github.com/0xAbhi13/0xMagicSearch",
+      "liveUrl": "",
+      "status": "Live",
+      "folder": "python",
+      "name": "0xMagicSearch",
+      "purpose": "Local AI object detection that turns your webcam into a scanner. Lightweight YOLOv4-tiny via OpenCV identifies objects in real time.",
+      "stack": [
+        "Python",
+        "Flask",
+        "OpenCV",
+        "YOLOv4-tiny"
+      ],
+      "facts": [
+        "Real-time object detection via webcam",
+        "YOLOv4-tiny with OpenCV DNN",
+        "Local knowledge base enriches detection",
+        "No cloud API"
+      ]
+    },
+    {
+      "_id": "0xaircanvas",
+      "title": "0xAirCanvas",
+      "shortDescription": "Draw in thin air. OpenCV and MediaPipe track your hand through the webcam, turning your fingertip into a smooth digital pen.",
+      "description": "Draw in thin air. OpenCV and MediaPipe track your hand through the webcam, turning your fingertip into a smooth digital pen.",
+      "thumbnail": {
+        "url": "/user-assets/projects/0xaircanvas/canvas.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/0xaircanvas/canvas.png",
+          "label": "Canvas"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/0xaircanvas/tracking.png",
+          "label": "Tracking"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "Flask",
+        "OpenCV",
+        "MediaPipe"
+      ],
+      "features": [
+        "Hand tracking via MediaPipe Hands",
+        "Fingertip becomes digital pen",
+        "Gesture-based controls",
+        "No stylus required"
+      ],
+      "category": "Interaction • Vision",
+      "githubUrl": "https://github.com/0xAbhi13/0xAirCanvas",
+      "liveUrl": "",
+      "status": "Live",
+      "folder": "python",
+      "name": "0xAirCanvas",
+      "purpose": "Draw in thin air. OpenCV and MediaPipe track your hand through the webcam, turning your fingertip into a smooth digital pen.",
+      "stack": [
+        "Python",
+        "Flask",
+        "OpenCV",
+        "MediaPipe"
+      ],
+      "facts": [
+        "Hand tracking via MediaPipe Hands",
+        "Fingertip becomes digital pen",
+        "Gesture-based controls",
+        "No stylus required"
+      ]
+    },
+    {
+      "_id": "0xvoicevision",
+      "title": "0xVoiceVision",
+      "shortDescription": "Speak a word and see it. Web Speech API transcribes your voice, Flask cleans the query, and Openverse pulls a matching image.",
+      "description": "Speak a word and see it. Web Speech API transcribes your voice, Flask cleans the query, and Openverse pulls a matching image.",
+      "thumbnail": {
+        "url": "/user-assets/projects/0xvoicevision/voice.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/0xvoicevision/voice.png",
+          "label": "Voice"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/0xvoicevision/result.png",
+          "label": "Result"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "Flask",
+        "Web Speech API",
+        "Openverse API"
+      ],
+      "features": [
+        "Voice → text via Web Speech API",
+        "Flask routes query to Openverse",
+        "Free Openverse — no API key",
+        "Animated reveal"
+      ],
+      "category": "Voice • Search",
+      "githubUrl": "https://github.com/0xAbhi13/0xVoiceVision",
+      "liveUrl": "",
+      "status": "Live",
+      "folder": "python",
+      "name": "0xVoiceVision",
+      "purpose": "Speak a word and see it. Web Speech API transcribes your voice, Flask cleans the query, and Openverse pulls a matching image.",
+      "stack": [
+        "Python",
+        "Flask",
+        "Web Speech API",
+        "Openverse API"
+      ],
+      "facts": [
+        "Voice → text via Web Speech API",
+        "Flask routes query to Openverse",
+        "Free Openverse — no API key",
+        "Animated reveal"
+      ]
+    },
+    {
+      "_id": "veda-tribute-page",
+      "title": "Tribute Page — Dr. A. P. J. Abdul Kalam",
+      "shortDescription": "VEDA Technology Web Development Internship Task 1 — tribute to Dr. A. P. J. Abdul Kalam (1931–2015): scientist, 11th President of India, teacher. Biography, achievements, timeline and verified quotes with accessible semantic HTML.",
+      "description": "VEDA Technology Web Development Internship Task 1 — tribute to Dr. A. P. J. Abdul Kalam (1931–2015): scientist, 11th President of India, teacher. Biography, achievements, timeline and verified quotes with accessible semantic HTML.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-tribute-page/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-tribute-page/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-tribute-page/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "Accessible",
+        "Responsive"
+      ],
+      "features": [
+        "Semantic tribute layout — hero + biography + achievements + timeline + quotes",
+        "Official portrait with attribution (Govt. of India / Wikimedia)",
+        "Topbar nav to page sections",
+        "Fully responsive, no framework"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/tribute-page",
+      "liveUrl": "https://0xabhi13.github.io/tribute-page/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Tribute Page — Dr. A. P. J. Abdul Kalam",
+      "purpose": "VEDA Technology Web Development Internship Task 1 — tribute to Dr. A. P. J. Abdul Kalam (1931–2015): scientist, 11th President of India, teacher. Biography, achievements, timeline and verified quotes with accessible semantic HTML.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "Accessible",
+        "Responsive"
+      ],
+      "facts": [
+        "Semantic tribute layout — hero + biography + achievements + timeline + quotes",
+        "Official portrait with attribution (Govt. of India / Wikimedia)",
+        "Topbar nav to page sections",
+        "Fully responsive, no framework"
+      ]
+    },
+    {
+      "_id": "veda-personal-intro",
+      "title": "Personal Introduction Page",
+      "shortDescription": "VEDA Technology internship personal introduction page of Abhishek Shahaji Jadhav — first-year BCA student and aspiring Web Developer from Baramati. Hero, about, skills, hobbies and contact in clean HTML/CSS with a little JavaScript.",
+      "description": "VEDA Technology internship personal introduction page of Abhishek Shahaji Jadhav — first-year BCA student and aspiring Web Developer from Baramati. Hero, about, skills, hobbies and contact in clean HTML/CSS with a little JavaScript.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-personal-intro/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-personal-intro/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-personal-intro/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive"
+      ],
+      "features": [
+        "Hero with quick facts — BCA VIIT Baramati",
+        "Sections: Home • About • Skills • Hobbies • Contact",
+        "Mobile nav toggle, skip-link accessible",
+        "GitHub CTA to @0xAbhi13"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/personal-introduction-page",
+      "liveUrl": "https://0xabhi13.github.io/personal-introduction-page/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Personal Introduction Page",
+      "purpose": "VEDA Technology internship personal introduction page of Abhishek Shahaji Jadhav — first-year BCA student and aspiring Web Developer from Baramati. Hero, about, skills, hobbies and contact in clean HTML/CSS with a little JavaScript.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive"
+      ],
+      "facts": [
+        "Hero with quick facts — BCA VIIT Baramati",
+        "Sections: Home • About • Skills • Hobbies • Contact",
+        "Mobile nav toggle, skip-link accessible",
+        "GitHub CTA to @0xAbhi13"
+      ]
+    },
+    {
+      "_id": "veda-simple-resume",
+      "title": "Simple Resume Website",
+      "shortDescription": "VEDA Technology Internship Day 3 of 45 — online resume of Abhishek Shahaji Jadhav (Web Developer & BCA student, VIIT Baramati). Skills, education, projects, internship and contact links plus downloadable resume.pdf.",
+      "description": "VEDA Technology Internship Day 3 of 45 — online resume of Abhishek Shahaji Jadhav (Web Developer & BCA student, VIIT Baramati). Skills, education, projects, internship and contact links plus downloadable resume.pdf.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-simple-resume/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-simple-resume/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-simple-resume/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "Responsive",
+        "Resume PDF"
+      ],
+      "features": [
+        "Hero: VEDA Internship Day 3 of 45",
+        "Sections: About • Education • Skills • Projects • Contact",
+        "Download Resume button (resume.pdf)",
+        "Clean header nav + accessible skip-link"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/simple-resume-website",
+      "liveUrl": "https://0xabhi13.github.io/simple-resume-website/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Simple Resume Website",
+      "purpose": "VEDA Technology Internship Day 3 of 45 — online resume of Abhishek Shahaji Jadhav (Web Developer & BCA student, VIIT Baramati). Skills, education, projects, internship and contact links plus downloadable resume.pdf.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "Responsive",
+        "Resume PDF"
+      ],
+      "facts": [
+        "Hero: VEDA Internship Day 3 of 45",
+        "Sections: About • Education • Skills • Projects • Contact",
+        "Download Resume button (resume.pdf)",
+        "Clean header nav + accessible skip-link"
+      ]
+    },
+    {
+      "_id": "veda-digital-clock",
+      "title": "Digital Clock",
+      "shortDescription": "VEDA Technology Web Development Internship Task 4 — real-time digital clock powered by JavaScript. Syncs from device clock every second, 12H/24H toggle, start/stop/reset, live date, no backend required.",
+      "description": "VEDA Technology Web Development Internship Task 4 — real-time digital clock powered by JavaScript. Syncs from device clock every second, 12H/24H toggle, start/stop/reset, live date, no backend required.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-digital-clock/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-digital-clock/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-digital-clock/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "features": [
+        "Real-time clock — updates every second",
+        "12H / 24H segmented toggle",
+        "Start / Stop / Reset controls + live status dot",
+        "GitHub Pages compatible relative paths"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/digital-clock",
+      "liveUrl": "https://0xabhi13.github.io/digital-clock/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Digital Clock",
+      "purpose": "VEDA Technology Web Development Internship Task 4 — real-time digital clock powered by JavaScript. Syncs from device clock every second, 12H/24H toggle, start/stop/reset, live date, no backend required.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "facts": [
+        "Real-time clock — updates every second",
+        "12H / 24H segmented toggle",
+        "Start / Stop / Reset controls + live status dot",
+        "GitHub Pages compatible relative paths"
+      ]
+    },
+    {
+      "_id": "veda-temp-converter",
+      "title": "Temperature Converter",
+      "shortDescription": "VEDA Technology Web Development Internship Task 5 — instant temperature converter between Celsius, Fahrenheit and Kelvin. Validated input, unit swap, copy-result, common reference presets, no backend required.",
+      "description": "VEDA Technology Web Development Internship Task 5 — instant temperature converter between Celsius, Fahrenheit and Kelvin. Validated input, unit swap, copy-result, common reference presets, no backend required.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-temp-converter/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-temp-converter/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-temp-converter/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "features": [
+        "Celsius ⇄ Fahrenheit ⇄ Kelvin — instant conversion",
+        "From/To selectors with one-click swap",
+        "Copy result + clear controls",
+        "Common references presets (freezing/boiling point, absolute zero, body temp)"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/temperature-converter",
+      "liveUrl": "https://0xabhi13.github.io/temperature-converter/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Temperature Converter",
+      "purpose": "VEDA Technology Web Development Internship Task 5 — instant temperature converter between Celsius, Fahrenheit and Kelvin. Validated input, unit swap, copy-result, common reference presets, no backend required.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "facts": [
+        "Celsius ⇄ Fahrenheit ⇄ Kelvin — instant conversion",
+        "From/To selectors with one-click swap",
+        "Copy result + clear controls",
+        "Common references presets (freezing/boiling point, absolute zero, body temp)"
+      ]
+    },
+    {
+      "_id": "veda-bmi-calculator",
+      "title": "BMI Calculator",
+      "shortDescription": "VEDA Technology Web Development Internship Task 6 — instant Body Mass Index calculator with weight category, visual BMI scale and per-field validation. No backend, no frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 6 — instant Body Mass Index calculator with weight category, visual BMI scale and per-field validation. No backend, no frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-bmi-calculator/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-bmi-calculator/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-bmi-calculator/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Validation"
+      ],
+      "features": [
+        "Standard BMI math — weight / (height in metres²), via one shared calculateBMI() path",
+        "Category badges — Underweight / Normal / Overweight / Obesity with colour coding",
+        "Visual BMI scale — four-segment indicator (14–40) with result marker and boundary ticks",
+        "Inline validation — rejects empty, abc, NaN, Infinity, zero/negative and out-of-range height/weight"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/BMI-calculator",
+      "liveUrl": "https://0xabhi13.github.io/BMI-calculator/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "BMI Calculator",
+      "purpose": "VEDA Technology Web Development Internship Task 6 — instant Body Mass Index calculator with weight category, visual BMI scale and per-field validation. No backend, no frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Validation"
+      ],
+      "facts": [
+        "Standard BMI math — weight / (height in metres²), via one shared calculateBMI() path",
+        "Category badges — Underweight / Normal / Overweight / Obesity with colour coding",
+        "Visual BMI scale — four-segment indicator (14–40) with result marker and boundary ticks",
+        "Inline validation — rejects empty, abc, NaN, Infinity, zero/negative and out-of-range height/weight"
+      ]
+    },
+    {
+      "_id": "veda-basic-calculator",
+      "title": "Basic Calculator",
+      "shortDescription": "VEDA Technology Web Development Internship Task 7 — four-operation calculator (add, subtract, multiply, divide) with keyboard support, no eval(), divide-by-zero guard and floating-point cleanup.",
+      "description": "VEDA Technology Web Development Internship Task 7 — four-operation calculator (add, subtract, multiply, divide) with keyboard support, no eval(), divide-by-zero guard and floating-point cleanup.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-basic-calculator/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-basic-calculator/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-basic-calculator/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "features": [
+        "Four operations via one shared operate() code path — no eval(), no Function()",
+        "Digit entry with overflow guard — 12 digits per number, leading zeros collapsed",
+        "Safe decimals — second dot ignored, leading dot becomes 0.",
+        "Accurate equals — floating-point artefacts cleaned (0.1+0.2=0.3), chained left-to-right model"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/basic-calculator",
+      "liveUrl": "https://0xabhi13.github.io/basic-calculator/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Basic Calculator",
+      "purpose": "VEDA Technology Web Development Internship Task 7 — four-operation calculator (add, subtract, multiply, divide) with keyboard support, no eval(), divide-by-zero guard and floating-point cleanup.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "facts": [
+        "Four operations via one shared operate() code path — no eval(), no Function()",
+        "Digit entry with overflow guard — 12 digits per number, leading zeros collapsed",
+        "Safe decimals — second dot ignored, leading dot becomes 0.",
+        "Accurate equals — floating-point artefacts cleaned (0.1+0.2=0.3), chained left-to-right model"
+      ]
+    },
+    {
+      "_id": "veda-quote-generator",
+      "title": "Random Quote Generator",
+      "shortDescription": "VEDA Technology Web Development Internship Task 8 — random quote generator with 35 hand-picked quotes across 8 categories, no quote API, no immediate repeats, copy and native Web Share.",
+      "description": "VEDA Technology Web Development Internship Task 8 — random quote generator with 35 hand-picked quotes across 8 categories, no quote API, no immediate repeats, copy and native Web Share.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-quote-generator/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-quote-generator/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-quote-generator/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Offline"
+      ],
+      "features": [
+        "35 hand-picked quotes across 8 categories — no quote API, zero runtime network requests",
+        "No immediate repeats — on-screen quote excluded from next draw",
+        "Instant first quote — valid quote on screen at page load",
+        "Copy to clipboard + native Web Share API where supported"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/random-quote-generator",
+      "liveUrl": "https://0xabhi13.github.io/random-quote-generator/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Random Quote Generator",
+      "purpose": "VEDA Technology Web Development Internship Task 8 — random quote generator with 35 hand-picked quotes across 8 categories, no quote API, no immediate repeats, copy and native Web Share.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Offline"
+      ],
+      "facts": [
+        "35 hand-picked quotes across 8 categories — no quote API, zero runtime network requests",
+        "No immediate repeats — on-screen quote excluded from next draw",
+        "Instant first quote — valid quote on screen at page load",
+        "Copy to clipboard + native Web Share API where supported"
+      ]
+    },
+    {
+      "_id": "veda-image-gallery",
+      "title": "Responsive Image Gallery",
+      "shortDescription": "VEDA Technology Web Development Internship Task 9 — responsive image gallery with 16 photographs in a fluid CSS Grid, accessible dialog lightbox, full keyboard control and image failure handling.",
+      "description": "VEDA Technology Web Development Internship Task 9 — responsive image gallery with 16 photographs in a fluid CSS Grid, accessible dialog lightbox, full keyboard control and image failure handling.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-image-gallery/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-image-gallery/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-image-gallery/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "features": [
+        "16 photographs across 5 themes — Mountains, Nature, Wildlife, Architecture, Travel",
+        "Fluid CSS Grid — repeat(auto-fill, minmax(240px,1fr)), no hard-coded column counts",
+        "Accessible lightbox — <dialog showModal()> with Escape handling and focus return",
+        "Full keyboard control — Tab inside preview, arrow keys move images, Esc closes"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/image-gallery",
+      "liveUrl": "https://0xabhi13.github.io/image-gallery/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Responsive Image Gallery",
+      "purpose": "VEDA Technology Web Development Internship Task 9 — responsive image gallery with 16 photographs in a fluid CSS Grid, accessible dialog lightbox, full keyboard control and image failure handling.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "facts": [
+        "16 photographs across 5 themes — Mountains, Nature, Wildlife, Architecture, Travel",
+        "Fluid CSS Grid — repeat(auto-fill, minmax(240px,1fr)), no hard-coded column counts",
+        "Accessible lightbox — <dialog showModal()> with Escape handling and focus return",
+        "Full keyboard control — Tab inside preview, arrow keys move images, Esc closes"
+      ]
+    },
+    {
+      "_id": "veda-faq-accordion",
+      "title": "FAQ Accordion",
+      "shortDescription": "VEDA Technology Web Development Internship Task 10 — professional, responsive FAQ accordion with 10 questions. Click to expand/collapse, single-open mode by default, fully accessible (aria-expanded, aria-controls, unique panel IDs, keyboard operable), smooth CSS transitions, vanilla JavaScript only — no frameworks, no build step, no backend.",
+      "description": "VEDA Technology Web Development Internship Task 10 — professional, responsive FAQ accordion with 10 questions. Click to expand/collapse, single-open mode by default, fully accessible (aria-expanded, aria-controls, unique panel IDs, keyboard operable), smooth CSS transitions, vanilla JavaScript only — no frameworks, no build step, no backend.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-faq-accordion/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-faq-accordion/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-faq-accordion/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "features": [
+        "10 FAQ questions with meaningful answers — web development, HTML/CSS/JS, responsiveness, DOM, reusability",
+        "Expand / collapse with smooth max-height transitions measured from scrollHeight",
+        "Single-open mode (toggle to multi-open via one flag)",
+        "Accessible: aria-expanded, aria-controls, unique panel IDs, visible focus rings",
+        "Keyboard operable: Tab, Enter, Space",
+        "Responsive: 320 px to desktop, no horizontal scroll",
+        "Works fully offline — zero dependencies"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/FAQ-accordion",
+      "liveUrl": "https://0xabhi13.github.io/FAQ-accordion/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "FAQ Accordion",
+      "purpose": "VEDA Technology Web Development Internship Task 10 — professional, responsive FAQ accordion with 10 questions. Click to expand/collapse, single-open mode by default, fully accessible (aria-expanded, aria-controls, unique panel IDs, keyboard operable), smooth CSS transitions, vanilla JavaScript only — no frameworks, no build step, no backend.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "facts": [
+        "10 FAQ questions with meaningful answers — web development, HTML/CSS/JS, responsiveness, DOM, reusability",
+        "Expand / collapse with smooth max-height transitions measured from scrollHeight",
+        "Single-open mode (toggle to multi-open via one flag)",
+        "Accessible: aria-expanded, aria-controls, unique panel IDs, visible focus rings",
+        "Keyboard operable: Tab, Enter, Space",
+        "Responsive: 320 px to desktop, no horizontal scroll",
+        "Works fully offline — zero dependencies"
+      ]
+    },
+    {
+      "_id": "veda-recipe-card-page",
+      "title": "Recipe Card — Creamy White Sauce Pasta",
+      "shortDescription": "VEDA Technology Web Development Internship Task 11 — horizontal editorial recipe card for Creamy White Sauce Pasta: image left, content right, interactive ingredient checklist with live progress, 7 staggered steps and chef's tip. No frameworks, no build step.",
+      "description": "VEDA Technology Web Development Internship Task 11 — horizontal editorial recipe card for Creamy White Sauce Pasta: image left, content right, interactive ingredient checklist with live progress, 7 staggered steps and chef's tip. No frameworks, no build step.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-recipe-card-page/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-recipe-card-page/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-recipe-card-page/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "features": [
+        "Horizontal card — image left 42%, content right 58%, ~1120px wide, responsive to single column",
+        "Recipe details — prep 10 min, cook 15 min, total 25 min, serves 2, Easy / Vegetarian / Kid-friendly",
+        "12-ingredient interactive checklist with live progress indicator",
+        "7 preparation steps with staggered entrance animation + chef's tip block"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/recipe-card-page",
+      "liveUrl": "https://0xabhi13.github.io/recipe-card-page/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Recipe Card — Creamy White Sauce Pasta",
+      "purpose": "VEDA Technology Web Development Internship Task 11 — horizontal editorial recipe card for Creamy White Sauce Pasta: image left, content right, interactive ingredient checklist with live progress, 7 staggered steps and chef's tip. No frameworks, no build step.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "facts": [
+        "Horizontal card — image left 42%, content right 58%, ~1120px wide, responsive to single column",
+        "Recipe details — prep 10 min, cook 15 min, total 25 min, serves 2, Easy / Vegetarian / Kid-friendly",
+        "12-ingredient interactive checklist with live progress indicator",
+        "7 preparation steps with staggered entrance animation + chef's tip block"
+      ]
+    },
+    {
+      "_id": "veda-pricing-table",
+      "title": "Responsive Pricing Table",
+      "shortDescription": "VEDA Technology Web Development Internship Task 12 — responsive pricing table with Basic, Pro and Premium plans, a highlighted Most Popular Pro card, feature lists with checkmarks, smooth button hover/focus states, CSS Grid layout and mobile stacking. HTML5 + CSS3 only, no frameworks, no build step.",
+      "description": "VEDA Technology Web Development Internship Task 12 — responsive pricing table with Basic, Pro and Premium plans, a highlighted Most Popular Pro card, feature lists with checkmarks, smooth button hover/focus states, CSS Grid layout and mobile stacking. HTML5 + CSS3 only, no frameworks, no build step.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-pricing-table/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-pricing-table/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-pricing-table/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "Responsive",
+        "CSS Grid"
+      ],
+      "features": [
+        "Three plans — Basic ₹0, Pro ₹499 (Most Popular), Premium ₹999 per month",
+        "Highlighted Pro card — orange border, stronger shadow, Most Popular badge",
+        "Feature lists with checkmark bullets for every plan",
+        "Hover and focus states on all CTA buttons",
+        "CSS Grid — 3 columns desktop, single column mobile, no horizontal scroll",
+        "Demo signup section — no fake payments or registration"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/pricing-table",
+      "liveUrl": "https://0xabhi13.github.io/pricing-table/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Responsive Pricing Table",
+      "purpose": "VEDA Technology Web Development Internship Task 12 — responsive pricing table with Basic, Pro and Premium plans, a highlighted Most Popular Pro card, feature lists with checkmarks, smooth button hover/focus states, CSS Grid layout and mobile stacking. HTML5 + CSS3 only, no frameworks, no build step.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "Responsive",
+        "CSS Grid"
+      ],
+      "facts": [
+        "Three plans — Basic ₹0, Pro ₹499 (Most Popular), Premium ₹999 per month",
+        "Highlighted Pro card — orange border, stronger shadow, Most Popular badge",
+        "Feature lists with checkmark bullets for every plan",
+        "Hover and focus states on all CTA buttons",
+        "CSS Grid — 3 columns desktop, single column mobile, no horizontal scroll",
+        "Demo signup section — no fake payments or registration"
+      ]
+    },
+    {
+      "_id": "veda-countdown-timer",
+      "title": "Countdown Timer",
+      "shortDescription": "VEDA Technology Web Development Internship Task 13 — live countdown to a configurable target date with Days / Hours / Minutes / Seconds, leading zeros, progress bar and datetime-local picker. No frameworks, no build step.",
+      "description": "VEDA Technology Web Development Internship Task 13 — live countdown to a configurable target date with Days / Hours / Minutes / Seconds, leading zeros, progress bar and datetime-local picker. No frameworks, no build step.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-countdown-timer/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-countdown-timer/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-countdown-timer/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "features": [
+        "Live countdown — setInterval every second, Days / Hours / Minutes / Seconds",
+        "Leading zeros — values like 04s display correctly",
+        "Custom target — datetime-local input + Set Countdown, empty/invalid/past validation",
+        "Progress bar + completion message — clears interval at zero, safe restarts"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/countdown-timer",
+      "liveUrl": "https://0xabhi13.github.io/countdown-timer/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Countdown Timer",
+      "purpose": "VEDA Technology Web Development Internship Task 13 — live countdown to a configurable target date with Days / Hours / Minutes / Seconds, leading zeros, progress bar and datetime-local picker. No frameworks, no build step.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "facts": [
+        "Live countdown — setInterval every second, Days / Hours / Minutes / Seconds",
+        "Leading zeros — values like 04s display correctly",
+        "Custom target — datetime-local input + Set Countdown, empty/invalid/past validation",
+        "Progress bar + completion message — clears interval at zero, safe restarts"
+      ]
+    },
+    {
+      "_id": "veda-color-palette-generator",
+      "title": "Color Palette Generator",
+      "shortDescription": "VEDA Technology Web Development Internship Task 14 — generate five random colors, view HEX codes, copy individual colors or all five at once with toast feedback. No frameworks, no build step.",
+      "description": "VEDA Technology Web Development Internship Task 14 — generate five random colors, view HEX codes, copy individual colors or all five at once with toast feedback. No frameworks, no build step.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-color-palette-generator/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-color-palette-generator/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-color-palette-generator/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Clipboard API"
+      ],
+      "features": [
+        "Random palette — five six-digit HEX via Math.random(), auto-generate on load",
+        "Copy per color + Copy All — Clipboard API with checkmark + toast feedback",
+        "Readable text — dark/light text auto-switches on background luminance",
+        "Palette counter #N + Generate button, Space/Enter when focused"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/color-palette-generator",
+      "liveUrl": "https://0xabhi13.github.io/color-palette-generator/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Color Palette Generator",
+      "purpose": "VEDA Technology Web Development Internship Task 14 — generate five random colors, view HEX codes, copy individual colors or all five at once with toast feedback. No frameworks, no build step.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Clipboard API"
+      ],
+      "facts": [
+        "Random palette — five six-digit HEX via Math.random(), auto-generate on load",
+        "Copy per color + Copy All — Clipboard API with checkmark + toast feedback",
+        "Readable text — dark/light text auto-switches on background luminance",
+        "Palette counter #N + Generate button, Space/Enter when focused"
+      ]
+    },
+    {
+      "_id": "veda-unit-converter",
+      "title": "Unit Converter",
+      "shortDescription": "VEDA Technology Web Development Internship Task 15 — instant length and weight converter as you type, swap units and reset. No frameworks, no build step.",
+      "description": "VEDA Technology Web Development Internship Task 15 — instant length and weight converter as you type, swap units and reset. No frameworks, no build step.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-unit-converter/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-unit-converter/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-unit-converter/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "features": [
+        "Length — mm, cm, m, km, inch, ft, yard, mile; Weight — mg, g, kg, tonne, oz, lb, stone",
+        "Instant results as you type + Swap Units + Reset",
+        "Clear result line — e.g. 10 Meters = 32.8084 Feet",
+        "Safe input handling — empty, invalid, zero, negative and very large numbers"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/unit-converter",
+      "liveUrl": "https://0xabhi13.github.io/unit-converter/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Unit Converter",
+      "purpose": "VEDA Technology Web Development Internship Task 15 — instant length and weight converter as you type, swap units and reset. No frameworks, no build step.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "facts": [
+        "Length — mm, cm, m, km, inch, ft, yard, mile; Weight — mg, g, kg, tonne, oz, lb, stone",
+        "Instant results as you type + Swap Units + Reset",
+        "Clear result line — e.g. 10 Meters = 32.8084 Feet",
+        "Safe input handling — empty, invalid, zero, negative and very large numbers"
+      ]
+    },
+    {
+      "_id": "veda-simple-to-do-list",
+      "title": "Simple To-Do List",
+      "shortDescription": "VEDA Technology Web Development Internship Task 16 — add and remove tasks stored in a JavaScript array in memory, with validation, counter and empty state. No persistence, no frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 16 — add and remove tasks stored in a JavaScript array in memory, with validation, counter and empty state. No persistence, no frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-simple-to-do-list/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-simple-to-do-list/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-simple-to-do-list/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "features": [
+        "Add + Delete — type and click Add or press Enter, per-task Delete button",
+        "Event delegation — single listener on the list, re-render on change",
+        "Task counter + empty state message",
+        "Safe rendering via textContent — HTML-like text shown safely"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/simple-to-do-list",
+      "liveUrl": "https://0xabhi13.github.io/simple-to-do-list/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Simple To-Do List",
+      "purpose": "VEDA Technology Web Development Internship Task 16 — add and remove tasks stored in a JavaScript array in memory, with validation, counter and empty state. No persistence, no frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "facts": [
+        "Add + Delete — type and click Add or press Enter, per-task Delete button",
+        "Event delegation — single listener on the list, re-render on change",
+        "Task counter + empty state message",
+        "Safe rendering via textContent — HTML-like text shown safely"
+      ]
+    },
+    {
+      "_id": "veda-random-password-generator",
+      "title": "Random Password Generator",
+      "shortDescription": "VEDA Technology Web Development Internship Task 17 — strong passwords with crypto.getRandomValues(), customizable length and character types, strength meter, copy and show/hide. No Math.random(), no backend.",
+      "description": "VEDA Technology Web Development Internship Task 17 — strong passwords with crypto.getRandomValues(), customizable length and character types, strength meter, copy and show/hide. No Math.random(), no backend.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-random-password-generator/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-random-password-generator/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-random-password-generator/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Web Crypto API"
+      ],
+      "features": [
+        "Secure randomness — crypto.getRandomValues() + rejection sampling + Fisher-Yates, no Math.random()",
+        "Length slider 4–64 + synced number input; upper/lower/numbers/symbols checkboxes",
+        "Guaranteed categories — every selected type appears at least once",
+        "Strength meter Weak / Fair / Strong / Very Strong + copy + show/hide + regenerate"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/random-password-generator",
+      "liveUrl": "https://0xabhi13.github.io/random-password-generator/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Random Password Generator",
+      "purpose": "VEDA Technology Web Development Internship Task 17 — strong passwords with crypto.getRandomValues(), customizable length and character types, strength meter, copy and show/hide. No Math.random(), no backend.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Web Crypto API"
+      ],
+      "facts": [
+        "Secure randomness — crypto.getRandomValues() + rejection sampling + Fisher-Yates, no Math.random()",
+        "Length slider 4–64 + synced number input; upper/lower/numbers/symbols checkboxes",
+        "Guaranteed categories — every selected type appears at least once",
+        "Strength meter Weak / Fair / Strong / Very Strong + copy + show/hide + regenerate"
+      ]
+    },
+    {
+      "_id": "veda-character-word-counter",
+      "title": "Character & Word Counter",
+      "shortDescription": "VEDA Technology Web Development Internship Task 18 — live text analyzer counting characters, words, sentences, characters without spaces and paragraphs, with reading-time estimate. No frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 18 — live text analyzer counting characters, words, sentences, characters without spaces and paragraphs, with reading-time estimate. No frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-character-word-counter/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-character-word-counter/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-character-word-counter/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "features": [
+        "Live analysis on input event — updates on every keystroke, paste or delete",
+        "6 stats — characters, words, sentences, chars w/o spaces, paragraphs, reading time (200 wpm)",
+        "Clear / Copy / Sample text / Select all + empty state",
+        "Sentence/paragraph edge cases handled — empty yields zero"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/character-word-counter",
+      "liveUrl": "https://0xabhi13.github.io/character-word-counter/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Character & Word Counter",
+      "purpose": "VEDA Technology Web Development Internship Task 18 — live text analyzer counting characters, words, sentences, characters without spaces and paragraphs, with reading-time estimate. No frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Realtime"
+      ],
+      "facts": [
+        "Live analysis on input event — updates on every keystroke, paste or delete",
+        "6 stats — characters, words, sentences, chars w/o spaces, paragraphs, reading time (200 wpm)",
+        "Clear / Copy / Sample text / Select all + empty state",
+        "Sentence/paragraph edge cases handled — empty yields zero"
+      ]
+    },
+    {
+      "_id": "veda-star-rating-widget",
+      "title": "Star Rating Widget",
+      "shortDescription": "VEDA Technology Web Development Internship Task 19 — interactive 5-star rating with hover preview, click select, live message and full keyboard support. No frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 19 — interactive 5-star rating with hover preview, click select, live message and full keyboard support. No frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-star-rating-widget/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-star-rating-widget/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-star-rating-widget/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "features": [
+        "5 clickable stars — gold #FFC107 filled, muted gray inactive",
+        "Hover preview separate from selected — moving away restores selection",
+        "Live message You rated this 4 out of 5 stars + contextual 1–5 feedback",
+        "Keyboard + ARIA — radiogroup, aria-checked, roving tabindex, visible focus rings"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/star-rating-widget",
+      "liveUrl": "https://0xabhi13.github.io/star-rating-widget/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Star Rating Widget",
+      "purpose": "VEDA Technology Web Development Internship Task 19 — interactive 5-star rating with hover preview, click select, live message and full keyboard support. No frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "facts": [
+        "5 clickable stars — gold #FFC107 filled, muted gray inactive",
+        "Hover preview separate from selected — moving away restores selection",
+        "Live message You rated this 4 out of 5 stars + contextual 1–5 feedback",
+        "Keyboard + ARIA — radiogroup, aria-checked, roving tabindex, visible focus rings"
+      ]
+    },
+    {
+      "_id": "veda-newsletter-signup-modal",
+      "title": "Newsletter Signup Modal",
+      "shortDescription": "VEDA Technology Web Development Internship Task 20 — auto-appearing accessible newsletter popup with email validation, success feedback and session-aware reopen prevention. No frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 20 — auto-appearing accessible newsletter popup with email validation, success feedback and session-aware reopen prevention. No frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-newsletter-signup-modal/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-newsletter-signup-modal/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-newsletter-signup-modal/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "features": [
+        "Auto-display after ~3s — fade-in + scale, dismiss via close / overlay / Escape",
+        "Session-aware via sessionStorage — no reopen after dismiss or signup",
+        "Email validation — HTML5 + JS regex, role=alert / aria-live errors",
+        "Focus trap + focus return, role=dialog aria-modal, no reload on success"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/newsletter-signup-modal",
+      "liveUrl": "https://0xabhi13.github.io/newsletter-signup-modal/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Newsletter Signup Modal",
+      "purpose": "VEDA Technology Web Development Internship Task 20 — auto-appearing accessible newsletter popup with email validation, success feedback and session-aware reopen prevention. No frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "facts": [
+        "Auto-display after ~3s — fade-in + scale, dismiss via close / overlay / Escape",
+        "Session-aware via sessionStorage — no reopen after dismiss or signup",
+        "Email validation — HTML5 + JS regex, role=alert / aria-live errors",
+        "Focus trap + focus return, role=dialog aria-modal, no reload on success"
+      ]
+    },
+    {
+      "_id": "veda-responsive-navbar-hamburger",
+      "title": "Responsive Navbar with Hamburger Menu",
+      "shortDescription": "VEDA Technology Web Development Internship Task 21 — sticky accessible navbar: horizontal on desktop, slide-in hamburger panel on mobile with backdrop and scroll-spy. No frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 21 — sticky accessible navbar: horizontal on desktop, slide-in hamburger panel on mobile with backdrop and scroll-spy. No frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-responsive-navbar-hamburger/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-responsive-navbar-hamburger/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-responsive-navbar-hamburger/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive"
+      ],
+      "features": [
+        "Sticky header + horizontal desktop menu with active-link styling",
+        "Hamburger animates to close — slide-in panel, backdrop, close on link/backdrop/Escape",
+        "aria-expanded / aria-label / aria-controls kept in sync",
+        "Scroll-spy via IntersectionObserver, 48px touch targets, 320px tested"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/responsive-navbar-hamburger",
+      "liveUrl": "https://0xabhi13.github.io/responsive-navbar-hamburger/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Responsive Navbar with Hamburger Menu",
+      "purpose": "VEDA Technology Web Development Internship Task 21 — sticky accessible navbar: horizontal on desktop, slide-in hamburger panel on mobile with backdrop and scroll-spy. No frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive"
+      ],
+      "facts": [
+        "Sticky header + horizontal desktop menu with active-link styling",
+        "Hamburger animates to close — slide-in panel, backdrop, close on link/backdrop/Escape",
+        "aria-expanded / aria-label / aria-controls kept in sync",
+        "Scroll-spy via IntersectionObserver, 48px touch targets, 320px tested"
+      ]
+    },
+    {
+      "_id": "veda-image-carousel-slider",
+      "title": "Image Carousel / Slider",
+      "shortDescription": "VEDA Technology Web Development Internship Task 22 — responsive accessible slider with autoplay, hover-pause, indicators, keyboard navigation and slide counter. No frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 22 — responsive accessible slider with autoplay, hover-pause, indicators, keyboard navigation and slide counter. No frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-image-carousel-slider/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-image-carousel-slider/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-image-carousel-slider/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive"
+      ],
+      "features": [
+        "5 slides — architecture, mountains, workspace, ocean, city",
+        "Autoplay via setInterval — pauses on hover/focus, timer resets on manual nav",
+        "Indicator dots + counter 01 / 05 + per-slide title/description",
+        "Prev/Next overlay buttons, arrow-key nav, modulo wrap-around, reduced-motion"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/image-carousel-slider",
+      "liveUrl": "https://0xabhi13.github.io/image-carousel-slider/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Image Carousel / Slider",
+      "purpose": "VEDA Technology Web Development Internship Task 22 — responsive accessible slider with autoplay, hover-pause, indicators, keyboard navigation and slide counter. No frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive"
+      ],
+      "facts": [
+        "5 slides — architecture, mountains, workspace, ocean, city",
+        "Autoplay via setInterval — pauses on hover/focus, timer resets on manual nav",
+        "Indicator dots + counter 01 / 05 + per-slide title/description",
+        "Prev/Next overlay buttons, arrow-key nav, modulo wrap-around, reduced-motion"
+      ]
+    },
+    {
+      "_id": "veda-tip-calculator",
+      "title": "Tip Calculator",
+      "shortDescription": "VEDA Technology Web Development Internship Task 23 — responsive tip calculator with preset and custom percentages, live splits per person and Indian Rupee formatting. No frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 23 — responsive tip calculator with preset and custom percentages, live splits per person and Indian Rupee formatting. No frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-tip-calculator/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-tip-calculator/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-tip-calculator/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Validation"
+      ],
+      "features": [
+        "Presets 5% / 10% / 15% / 20% / 25% + custom % input synced with highlight",
+        "Live — Tip Amount, Total Bill, Tip Per Person, Total Per Person",
+        "People stepper min 1, whole numbers only; Bill validation rejects negatives/invalid",
+        "₹ via Intl.NumberFormat, 2 decimals, floating-point safe + Reset"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/tip-calculator",
+      "liveUrl": "https://0xabhi13.github.io/tip-calculator/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Tip Calculator",
+      "purpose": "VEDA Technology Web Development Internship Task 23 — responsive tip calculator with preset and custom percentages, live splits per person and Indian Rupee formatting. No frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Validation"
+      ],
+      "facts": [
+        "Presets 5% / 10% / 15% / 20% / 25% + custom % input synced with highlight",
+        "Live — Tip Amount, Total Bill, Tip Per Person, Total Per Person",
+        "People stepper min 1, whole numbers only; Bill validation rejects negatives/invalid",
+        "₹ via Intl.NumberFormat, 2 decimals, floating-point safe + Reset"
+      ]
+    },
+    {
+      "_id": "veda-rock-paper-scissors",
+      "title": "Rock Paper Scissors",
+      "shortDescription": "VEDA Technology Web Development Internship Task 24 — play Rock Paper Scissors against the computer with live scoring, result display and reset. No frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 24 — play Rock Paper Scissors against the computer with live scoring, result display and reset. No frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-rock-paper-scissors/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-rock-paper-scissors/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-rock-paper-scissors/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "features": [
+        "Three choice buttons — Rock, Paper, Scissors vs Math.random() computer choice",
+        "Correct logic — beats rules + identical choices draw",
+        "Running score — Player wins / Computer wins / Draws + round counter",
+        "Reset clears scores, round result and messages; fully keyboard operable"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/rock-paper-scissors",
+      "liveUrl": "https://0xabhi13.github.io/rock-paper-scissors/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Rock Paper Scissors",
+      "purpose": "VEDA Technology Web Development Internship Task 24 — play Rock Paper Scissors against the computer with live scoring, result display and reset. No frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "facts": [
+        "Three choice buttons — Rock, Paper, Scissors vs Math.random() computer choice",
+        "Correct logic — beats rules + identical choices draw",
+        "Running score — Player wins / Computer wins / Draws + round counter",
+        "Reset clears scores, round result and messages; fully keyboard operable"
+      ]
+    },
+    {
+      "_id": "veda-number-guessing-game",
+      "title": "Number Guessing Game",
+      "shortDescription": "VEDA Technology Web Development Internship Task 25 — guess a secret number with higher/lower hints, difficulty levels, guess history and localStorage best score. No frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 25 — guess a secret number with higher/lower hints, difficulty levels, guess history and localStorage best score. No frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-number-guessing-game/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-number-guessing-game/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-number-guessing-game/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "localStorage"
+      ],
+      "features": [
+        "Secret 1–100 default — Math.floor(random) + Too Low / Too High hints",
+        "Attempts + remaining display, validation rejects empty/non-numeric/decimal/out-of-range",
+        "Difficulties — Easy 1–50, Medium 1–100, Hard 1–500 + one parity hint per game",
+        "Best score per difficulty in localStorage; colour-coded history chips + confetti win"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/number-guessing-game",
+      "liveUrl": "https://0xabhi13.github.io/number-guessing-game/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Number Guessing Game",
+      "purpose": "VEDA Technology Web Development Internship Task 25 — guess a secret number with higher/lower hints, difficulty levels, guess history and localStorage best score. No frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "localStorage"
+      ],
+      "facts": [
+        "Secret 1–100 default — Math.floor(random) + Too Low / Too High hints",
+        "Attempts + remaining display, validation rejects empty/non-numeric/decimal/out-of-range",
+        "Difficulties — Easy 1–50, Medium 1–100, Hard 1–500 + one parity hint per game",
+        "Best score per difficulty in localStorage; colour-coded history chips + confetti win"
+      ]
+    },
+    {
+      "_id": "veda-signup-form",
+      "title": "Signup Form with Validation",
+      "shortDescription": "VEDA Technology Web Development Internship Task 26 — accessible signup form with real-time validation, password strength indicator, show/hide toggles and success message. No alert(), no backend.",
+      "description": "VEDA Technology Web Development Internship Task 26 — accessible signup form with real-time validation, password strength indicator, show/hide toggles and success message. No alert(), no backend.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-signup-form/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-signup-form/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-signup-form/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Validation"
+      ],
+      "features": [
+        "Full Name min 3 letters, email regex, password min 8 with upper/lower/number/special",
+        "Confirm password match + dynamic Weak / Fair / Good / Strong progress bar",
+        "Real-time inline errors, auto-clear on fix, submit disabled while invalid",
+        "Show/hide toggles, aria-invalid / aria-live, Reset / Clear + success message"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/signup-form",
+      "liveUrl": "https://0xabhi13.github.io/signup-form/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Signup Form with Validation",
+      "purpose": "VEDA Technology Web Development Internship Task 26 — accessible signup form with real-time validation, password strength indicator, show/hide toggles and success message. No alert(), no backend.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Validation"
+      ],
+      "facts": [
+        "Full Name min 3 letters, email regex, password min 8 with upper/lower/number/special",
+        "Confirm password match + dynamic Weak / Fair / Good / Strong progress bar",
+        "Real-time inline errors, auto-clear on fix, submit disabled while invalid",
+        "Show/hide toggles, aria-invalid / aria-live, Reset / Clear + success message"
+      ]
+    },
+    {
+      "_id": "veda-weather-icon-display",
+      "title": "Weather Icon Display (Static Data)",
+      "shortDescription": "VEDA Technology Web Development Internship Task 27 — weather condition selector showing matching icon, description and themed background from static JavaScript data. No APIs, no backend.",
+      "description": "VEDA Technology Web Development Internship Task 27 — weather condition selector showing matching icon, description and themed background from static JavaScript data. No APIs, no backend.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-weather-icon-display/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-weather-icon-display/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-weather-icon-display/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Offline"
+      ],
+      "features": [
+        "8 conditions — Sunny, Partly Cloudy, Cloudy, Rainy, Thunderstorm, Snowy, Foggy, Windy",
+        "Instant icon + name + description + themed gradient background on select",
+        "Large emoji with per-condition animations + welcome state + Reset",
+        "Static data only — zero API calls, 320px responsive"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/weather-icon-display",
+      "liveUrl": "https://0xabhi13.github.io/weather-icon-display/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Weather Icon Display (Static Data)",
+      "purpose": "VEDA Technology Web Development Internship Task 27 — weather condition selector showing matching icon, description and themed background from static JavaScript data. No APIs, no backend.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Offline"
+      ],
+      "facts": [
+        "8 conditions — Sunny, Partly Cloudy, Cloudy, Rainy, Thunderstorm, Snowy, Foggy, Windy",
+        "Instant icon + name + description + themed gradient background on select",
+        "Large emoji with per-condition animations + welcome state + Reset",
+        "Static data only — zero API calls, 320px responsive"
+      ]
+    },
+    {
+      "_id": "veda-flashcard-app",
+      "title": "Flashcard Learning App",
+      "shortDescription": "VEDA Technology Web Development Internship Task 28 — interactive flashcard app with 3D flip, Previous/Next, shuffle, restart, keyboard controls and progress tracking. Static deck, no backend.",
+      "description": "VEDA Technology Web Development Internship Task 28 — interactive flashcard app with 3D flip, Previous/Next, shuffle, restart, keyboard controls and progress tracking. Static deck, no backend.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-flashcard-app/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-flashcard-app/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-flashcard-app/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Offline"
+      ],
+      "features": [
+        "15 programming/web flashcards as objects — HTML, CSS, JS concepts",
+        "3D flip — perspective + preserve-3d + backface-visibility, click to flip",
+        "Prev/Next with boundary disabled states, resets to question side",
+        "Progress Card X of Y + % bar, Shuffle Deck, Restart, completion message, Space/arrows"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/flashcard-app",
+      "liveUrl": "https://0xabhi13.github.io/flashcard-app/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Flashcard Learning App",
+      "purpose": "VEDA Technology Web Development Internship Task 28 — interactive flashcard app with 3D flip, Previous/Next, shuffle, restart, keyboard controls and progress tracking. Static deck, no backend.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Offline"
+      ],
+      "facts": [
+        "15 programming/web flashcards as objects — HTML, CSS, JS concepts",
+        "3D flip — perspective + preserve-3d + backface-visibility, click to flip",
+        "Prev/Next with boundary disabled states, resets to question side",
+        "Progress Card X of Y + % bar, Shuffle Deck, Restart, completion message, Space/arrows"
+      ]
+    },
+    {
+      "_id": "veda-animated-skill-progress-bars",
+      "title": "Animated Skill / Progress Bars",
+      "shortDescription": "VEDA Technology Web Development Internship Task 29 — Skills section with 8 animated progress bars filling via IntersectionObserver once on scroll into view. No frameworks.",
+      "description": "VEDA Technology Web Development Internship Task 29 — Skills section with 8 animated progress bars filling via IntersectionObserver once on scroll into view. No frameworks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-animated-skill-progress-bars/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-animated-skill-progress-bars/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-animated-skill-progress-bars/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "IntersectionObserver"
+      ],
+      "features": [
+        "8 skills — name left, % right, bar starts 0% fills to data-progress target",
+        "IntersectionObserver triggers once, then disconnects — no re-flashing",
+        "CSS width transition cubic-bezier + staggered cascade, stops exactly at target",
+        "Accessible — role=progressbar aria-valuenow/min/max, prefers-reduced-motion"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/animated-skill-progress-bars",
+      "liveUrl": "https://0xabhi13.github.io/animated-skill-progress-bars/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Animated Skill / Progress Bars",
+      "purpose": "VEDA Technology Web Development Internship Task 29 — Skills section with 8 animated progress bars filling via IntersectionObserver once on scroll into view. No frameworks.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "IntersectionObserver"
+      ],
+      "facts": [
+        "8 skills — name left, % right, bar starts 0% fills to data-progress target",
+        "IntersectionObserver triggers once, then disconnects — no re-flashing",
+        "CSS width transition cubic-bezier + staggered cascade, stops exactly at target",
+        "Accessible — role=progressbar aria-valuenow/min/max, prefers-reduced-motion"
+      ]
+    },
+    {
+      "_id": "veda-404-error-page",
+      "title": "Professional 404 Error Page",
+      "shortDescription": "VEDA Technology Web Development Internship Task 30 — premium 404 page with giant gradient 404, pure-CSS browser + astronaut illustration, requested-path chip and working Back to Homepage / Go Back nav. No external images.",
+      "description": "VEDA Technology Web Development Internship Task 30 — premium 404 page with giant gradient 404, pure-CSS browser + astronaut illustration, requested-path chip and working Back to Homepage / Go Back nav. No external images.",
+      "thumbnail": {
+        "url": "/user-assets/projects/veda-404-error-page/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/veda-404-error-page/hero.png",
+          "label": "Hero"
+        },
+        {
+          "_id": "img-1",
+          "id": "img-1",
+          "url": "/user-assets/projects/veda-404-error-page/overview.png",
+          "label": "Overview"
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "features": [
+        "Giant gradient 404 clamp()-scaled with gentle float animation",
+        "Pure-CSS art — floating browser window, lost astronaut, planet, orbit, stars — zero images",
+        "Requested-path chip from location.pathname + friendly Oops! copy",
+        "Back to Homepage homepage.html + Go Back history.back() + homepage fallback"
+      ],
+      "category": "VEDA Internship • Web",
+      "githubUrl": "https://github.com/0xAbhi13/404-error-page",
+      "liveUrl": "https://0xabhi13.github.io/404-error-page/",
+      "status": "Live",
+      "folder": "veda",
+      "name": "Professional 404 Error Page",
+      "purpose": "VEDA Technology Web Development Internship Task 30 — premium 404 page with giant gradient 404, pure-CSS browser + astronaut illustration, requested-path chip and working Back to Homepage / Go Back nav. No external images.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Accessible"
+      ],
+      "facts": [
+        "Giant gradient 404 clamp()-scaled with gentle float animation",
+        "Pure-CSS art — floating browser window, lost astronaut, planet, orbit, stars — zero images",
+        "Requested-path chip from location.pathname + friendly Oops! copy",
+        "Back to Homepage homepage.html + Go Back history.back() + homepage fallback"
+      ]
+    }
+  ]
+}
