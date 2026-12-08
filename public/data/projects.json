@@ -402,6 +402,70 @@
       ]
     },
     {
+      "_id": "attendx",
+      "title": "AttendX",
+      "shortDescription": "A secure attendance workspace for FY BCA 2026–27. One CR marks each lecture; every student signs in to see their own register, subject breakdown, shortage position, and calendar.",
+      "description": "AttendX is a secure attendance workspace for FY BCA 2026–27. CR staff can mark and correct attendance, manage students, classes, subjects, timetables and academic calendars, review audit trails, and export detailed reports. Students can view their own register, subject breakdown, attendance shortage, recent records, upcoming classes, and calendar. Built as a single Cloudflare Worker with a React frontend, Hono JSON API, Cloudflare D1 storage, secure authentication, CSRF protection, and server-side ownership checks.",
+      "thumbnail": {
+        "url": "/user-assets/projects/attendx/hero.png"
+      },
+      "images": [
+        {
+          "_id": "img-0",
+          "id": "img-0",
+          "url": "/user-assets/projects/attendx/hero.png",
+          "label": "AttendX sign-in page"
+        }
+      ],
+      "technologies": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS 4",
+        "Cloudflare Workers",
+        "Hono",
+        "Cloudflare D1",
+        "SQLite",
+        "React Router 7",
+        "Recharts",
+        "Radix UI",
+        "Framer Motion",
+        "React Hook Form",
+        "Zod"
+      ],
+      "features": [
+        "Mark attendance as Present, Absent, Late, or Leave for every active student.",
+        "Track lecture history, corrections with mandatory reasons, permanent audit trails, and shortage position.",
+        "Manage students, classes, subjects, weekly timetables, holidays, cancelled days, and academic calendar.",
+        "Generate class, subject, lecture, monthly, shortage, and individual-student reports as CSV, Excel, or PDF.",
+        "Separate CR and student portals with secure authentication and server-side ownership checks."
+      ],
+      "category": "Attendance • Full Stack • Education",
+      "githubUrl": "",
+      "liveUrl": "https://attendx.0xabhi13.bond/",
+      "status": "Live",
+      "folder": "web",
+      "name": "AttendX",
+      "purpose": "A secure attendance workspace for FY BCA 2026–27. One CR marks each lecture; every student signs in to see their own register, subject breakdown, shortage position, and calendar.",
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS 4",
+        "Cloudflare Workers",
+        "Hono",
+        "Cloudflare D1",
+        "SQLite"
+      ],
+      "facts": [
+        "Mark attendance as Present, Absent, Late, or Leave for every active student.",
+        "Track lecture history, corrections with mandatory reasons, permanent audit trails, and shortage position.",
+        "Manage students, classes, subjects, weekly timetables, holidays, cancelled days, and academic calendar.",
+        "Generate class, subject, lecture, monthly, shortage, and individual-student reports as CSV, Excel, or PDF.",
+        "Separate CR and student portals with secure authentication and server-side ownership checks."
+      ]
+    },
+    {
       "_id": "veda-tribute-page",
       "title": "Tribute Page — Dr. A. P. J. Abdul Kalam",
       "shortDescription": "VEDA Technology Web Development Internship Task 1 — tribute to Dr. A. P. J. Abdul Kalam (1931–2015): scientist, 11th President of India, teacher. Biography, achievements, timeline and verified quotes with accessible semantic HTML.",

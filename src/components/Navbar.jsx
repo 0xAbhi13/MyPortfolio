@@ -39,22 +39,34 @@ export default function Navbar({ profile, projects }) {
 
   function onNav(e, item) {
     e.preventDefault()
+    setOpen(false)
+
     if (item.key === 'home') {
-      if (window.location.pathname !== '/') {
+      if (location.pathname !== '/') {
         navigate('/')
-        setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 100)
+        setTimeout(() => {
+          window.scrollTo({ top: 0, behavior: 'smooth' })
+          if (window.__lenis) window.__lenis.scrollTo(0, { duration: 0.8 })
+        }, 100)
       } else {
         window.scrollTo({ top: 0, behavior: 'smooth' })
+        if (window.__lenis) window.__lenis.scrollTo(0, { duration: 0.8 })
       }
       return
     }
-    if (window.location.pathname !== '/') {
-      navigate(`/${item.path}`)
-    } else {
-      const id = item.path.replace('#', '')
+
+    const id = item.path.replace('#', '')
+    const scrollToTarget = () => {
       const el = document.getElementById(id)
       if (el) el.scrollIntoView({ behavior: 'smooth' })
       else window.scrollTo({ top: 0, behavior: 'smooth' })
+    }
+
+    if (location.pathname !== '/') {
+      navigate({ pathname: '/', hash: id })
+      setTimeout(scrollToTarget, 100)
+    } else {
+      scrollToTarget()
     }
   }
 
@@ -80,7 +92,14 @@ export default function Navbar({ profile, projects }) {
           ))}
         </div>
 
-        <button className="nav-hamburger" onClick={() => setOpen(!open)} aria-label="Toggle navigation menu">
+        <button
+          type="button"
+          className="nav-hamburger"
+          onClick={() => setOpen((current) => !current)}
+          aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={open}
+          aria-controls="nav-mobile-drawer"
+        >
           {open ? <X size={24} /> : <Menu size={24} />}
         </button>
 
@@ -93,6 +112,32 @@ export default function Navbar({ profile, projects }) {
           </span>
         </a>
       </div>
+
+      {open && (
+        <div className="nav-mobile-drawer" id="nav-mobile-drawer">
+          <div className="mobile-drawer-links">
+            {NAV.map((item) => (
+              <a
+                key={item.key}
+                href={item.path}
+                onClick={(e) => onNav(e, item)}
+                className="mobile-drawer-link"
+              >
+                {item.label}
+              </a>
+            ))}
+          </div>
+          <div className="mobile-drawer-footer">
+            <a
+              href="#achievements"
+              onClick={(e) => onNav(e, { key: 'achievements', path: '#achievements' })}
+              className="mobile-cert-btn"
+            >
+              <Award size={20} /><span>Certificates</span>
+            </a>
+          </div>
+        </div>
+      )}
     </nav>
   )
 }

@@ -37,7 +37,7 @@ is kept at `public/data/original-data.json`, and unmapped fields are preserved.
 Profile shown: **Abhishek Jadhav** ("Web Developer", `headline` = "Web Developer |
 AWS & Cloudflare", BCA Baramati 2026, `contact@0xabhi13.bond`, GitHub
 `@0xAbhi13`, LinkedIn `0xAbhi13`, resume `Abhishek_Jadhav_Resume.pdf`).
-37 projects (7 main + 30 VEDA internship), 11 certifications, 5 skill categories.
+38 projects (8 main + 30 VEDA internship), 11 certifications, 5 skill categories.
 `role` = "Web Developer"; empty `database` skills left empty; no
 instagram/youtube/twitter added. See `src/api.js` `mapProfile`/`mapProject`
 for the exact field mapping. Your original `skills` array is preserved as
